@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-03 05:30:01 +08** / 2026-12-02 21:30:01 UTC.
+Checked **2026-12-03 06:30:01 +08** / 2026-12-02 22:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 59,804.01 |
 | Previous completed close | 59,707.26 |
 | Close time | 2026-12-03 04:00:00 +08 / 2026-12-02 20:00:00 UTC |
-| Current price | 59,490.64 at 2026-12-02 21:30:02 UTC |
-| Range low / high | 59,224.27 / 60,751.05 |
+| Current price | 59,271.38 at 2026-12-02 22:30:02 UTC |
+| Range low / high | 58,973.42 / 60,751.05 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price is still inside the frozen pivots and neutrality holds. Latest 4H close rose slightly, but the quote sits below it, so action remains mid-range with no confirmation. Bias stays neutral. Key levels are 57778.35 lower and 62639.52 upper. Risk: a completed 4H close outside either pivot would invalidate neutrality.
+Previous read was right: price remains inside the frozen pivots and neutrality still holds. Latest 4H close edged up to 59804.01, but the quote at 59271.38 sits below it, so action is still mid-range with no confirmation. Bias neutral. Key levels remain 57778.35 lower and 62639.52 upper. Risk: a completed 4H close outside either pivot would invalidate neutrality.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,8 +70,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,677.83 |
 | Previous completed close | 1,667.83 |
 | Close time | 2026-12-03 04:00:00 +08 / 2026-12-02 20:00:00 UTC |
-| Current price | 1,668.95 at 2026-12-02 21:30:04 UTC |
-| Range low / high | 1,650.00 / 1,698.48 |
+| Current price | 1,660.18 at 2026-12-02 22:30:04 UTC |
+| Range low / high | 1,648.08 / 1,698.48 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was broadly right: price remains inside the frozen pivots and neutral bias still holds. Updated: bias stays neutral; latest 4H close 1677.83 and current quote 1668.95 are still mid-range, not confirming a break. Key levels remain 1581.47 and 1770.55. Risk is range whipsaw/false break; view invalidates only on a sustained 4H close outside either pivot.
+Previous read was right: price is still inside the frozen pivots and neutral bias holds. Latest 4H close 1677.83 and quote 1660.18 remain mid-range, so no pivot break is confirmed. Key levels stay 1581.47 and 1770.55. Risk is range whipsaw/false break; view invalidates only on a sustained 4H close outside either pivot.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -100,148 +100,51 @@ Selling an existing long and opening a short are different actions. Targets are 
 
 ## XAUUSD
 
-STATUS: NO NEW SIGNAL
-ACTION NOW: WAIT FOR CONFIRMATION
+STATUS: DATA UNAVAILABLE
+ACTION NOW: WAIT FOR VERIFIED DATA
 
-**COMBINED (4H + 1H): HOLD** — 4H bullish but 1H trend↑ but momentum↓
+**COMBINED (4H + 1H): HOLD** — unverified data
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=OANDA%3AXAUUSD&interval=240)
 
-Shadow research: **WAIT / REJECTED — TOO_FAR_FROM_PIVOT**. Baseline unchanged; no order or fill. Range age review due; levels have not moved.
+Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline unchanged; no order or fill.
 
-4H direction / 1H entry: **WAIT / RETEST_PENDING — WAIT_FOR_RETEST**. No order or fill.
+4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-Completed-candle state: **bullish**. No new 4H candle since the previous check.
-
-| Market data | Value |
-|---|---|
-| Latest completed 4H close | 3,662.78 |
-| Previous completed close | 3,649.65 |
-| Close time | 2026-12-03 04:00:00 +08 / 2026-12-02 20:00:00 UTC |
-| Current price | 3,660.84 at 2026-12-02 21:30:06 UTC |
-| Range low / high | 3,570.99 / 3,679.93 |
-
-Range definition: Last six completed 4H candles, 2026-12-01T20:00:00Z to 2026-12-02T20:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
-Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
-
-### Trade levels — conditional plans
-
-| Action | Confirmation / level | T1 / T2 |
-|---|---|---|
-| Buy entry | New 4H cross above 3,646.80, then a later completed retest and hold | 3,809.10 / 3,971.39 |
-| Sell/exit long | Completed 4H close below 3,646.80 after a bullish setup | — |
-| Short entry | New 4H cross below 3,484.51, then a later completed retest and rejection | 3,322.21 / 3,159.91 |
-| Buy/exit short | Completed 4H close above 3,484.51 after a bearish setup | — |
-
-Tracked setup: **BUY**, first confirmed 2026-12-02 16:00:00 UTC. Invalidation: completed close below 3,646.80.
-Retest: confirmed on a later completed bar at 2026-12-02 20:00:00 UTC; this is not a promise of a current fill.
-
-### AI analysis
-
-Previous read was right: retest confirmed and price held above 3646.8. Bias cautiously up; latest 4H close 3662.78 and live quote 3660.84 hold above the 3646.8 pivot, with rising closes supporting acceptance. Key support is 3646.8, then 3617/3595; upside references 3809 and 3971. Risk: a completed 4H close below 3646.8 invalidates the bullish tilt. No new signal; confirmation pending.
-
-
-Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
-Selling an existing long and opening a short are different actions. Targets are conditional; closed-bar invalidation is not a guaranteed stop-loss fill.
-
-[Source 1](https://developer.oanda.com/rest-live-v20/instrument-df/)
-[Source 2](https://developer.oanda.com/rest-live-v20/pricing-ep/)
+OANDA market closed or instrument not tradeable; no current signal
+Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## USOIL
 
-STATUS: NO NEW SIGNAL
-ACTION NOW: WAIT FOR CONFIRMATION
+STATUS: DATA UNAVAILABLE
+ACTION NOW: WAIT FOR VERIFIED DATA
 
-**COMBINED (4H + 1H): HOLD** — 4H neutral, no structure
+**COMBINED (4H + 1H): HOLD** — unverified data
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=OANDA%3AWTICOUSD&interval=240)
 
-Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchanged; no order or fill.
+Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline unchanged; no order or fill.
 
-4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
+4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
-
-| Market data | Value |
-|---|---|
-| Latest completed 4H close | 87.89 |
-| Previous completed close | 87.99 |
-| Close time | 2026-12-03 04:00:00 +08 / 2026-12-02 20:00:00 UTC |
-| Current price | 88.39 at 2026-12-02 21:30:08 UTC |
-| Range low / high | 86.93 / 88.97 |
-
-Range definition: Last six completed 4H candles, 2026-12-01T20:00:00Z to 2026-12-02T20:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
-Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
-
-### Trade levels — conditional plans
-
-| Action | Confirmation / level | T1 / T2 |
-|---|---|---|
-| Buy entry | New 4H cross above 88.00, then a later completed retest and hold | 92.42 / 96.83 |
-| Sell/exit long | Completed 4H close below 88.00 after a bullish setup | — |
-| Short entry | New 4H cross below 83.58, then a later completed retest and rejection | 79.16 / 74.74 |
-| Buy/exit short | Completed 4H close above 83.58 after a bearish setup | — |
-
-No tracked active setup. Price state alone does not establish a new entry.
-
-### AI analysis
-
-Previous read was too bearish: quote has moved above 87.997, though no completed 4H close confirms it. Bias is neutral with a slight bullish tilt; price is testing the upper pivot, not a confirmed breakout. Key levels: 87.997 confirmation, 83.578 support/invalidation. Risk: rejection back below 87.997 would keep the range intact and invalidate the tilt.
-
-
-Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
-Selling an existing long and opening a short are different actions. Targets are conditional; closed-bar invalidation is not a guaranteed stop-loss fill.
-
-[Source 1](https://developer.oanda.com/rest-live-v20/instrument-df/)
-[Source 2](https://developer.oanda.com/rest-live-v20/pricing-ep/)
+OANDA market closed or instrument not tradeable; no current signal
+Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## SPX500
 
-STATUS: NO NEW SIGNAL
-ACTION NOW: WAIT FOR CONFIRMATION
+STATUS: DATA UNAVAILABLE
+ACTION NOW: WAIT FOR VERIFIED DATA
 
-**COMBINED (4H + 1H): HOLD** — 4H neutral, no structure
+**COMBINED (4H + 1H): HOLD** — unverified data
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=OANDA%3ASPX500USD&interval=240)
 
-Shadow research: **WAIT / REJECTED — TOO_FAR_FROM_PIVOT**. Baseline unchanged; no order or fill. Range age review due; levels have not moved.
+Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline unchanged; no order or fill.
 
-4H direction / 1H entry: **WAIT / WATCHING — HOURLY_HISTORY_GAP**. No order or fill.
+4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
-
-| Market data | Value |
-|---|---|
-| Latest completed 4H close | 7,419.90 |
-| Previous completed close | 7,404.10 |
-| Close time | 2026-12-03 04:00:00 +08 / 2026-12-02 20:00:00 UTC |
-| Current price | 7,398.90 at 2026-12-02 21:30:06 UTC |
-| Range low / high | 7,371.60 / 7,429.20 |
-
-Range definition: Last six completed 4H candles, 2026-12-01T20:00:00Z to 2026-12-02T20:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
-Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
-
-### Trade levels — conditional plans
-
-| Action | Confirmation / level | T1 / T2 |
-|---|---|---|
-| Buy entry | New 4H cross above 7,426.40, then a later completed retest and hold | 7,722.60 / 8,018.80 |
-| Sell/exit long | Completed 4H close below 7,426.40 after a bullish setup | — |
-| Short entry | New 4H cross below 7,130.20, then a later completed retest and rejection | 6,834.00 / 6,537.80 |
-| Buy/exit short | Completed 4H close above 7,130.20 after a bearish setup | — |
-
-No tracked active setup. Price state alone does not establish a new entry.
-
-### AI analysis
-
-Previous read was right: price remains below the upper pivot and neutrality holds. The latest 4H close edged higher but the current quote slipped back under it, so upside confirmation is still absent. Bias stays neutral between 7130.2 support and 7426.4 resistance. Risk: a decisive close beyond either invalidates neutrality; otherwise wait.
-
-
-Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
-Selling an existing long and opening a short are different actions. Targets are conditional; closed-bar invalidation is not a guaranteed stop-loss fill.
-
-[Source 1](https://developer.oanda.com/rest-live-v20/instrument-df/)
-[Source 2](https://developer.oanda.com/rest-live-v20/pricing-ep/)
+OANDA market closed or instrument not tradeable; no current signal
+Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## TradingView drawings
 
