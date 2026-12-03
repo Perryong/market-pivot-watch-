@@ -7,23 +7,27 @@
       "upper": 62639.52,
       "origin": "Frozen high/low of six prior completed 4H candles; latest excluded",
       "baseline_end": 1795233600,
-      "last_end": 1796270400,
+      "last_end": 1796284800,
       "last_bar": [
-        1796256000,
-        58934.83,
-        59639.82,
-        58934.83,
-        59379.71
+        1796270400,
+        59379.72,
+        59457.15,
+        55866.0,
+        56173.55
       ],
-      "setup": null,
+      "setup": {
+        "side": "SELL",
+        "signal_end": 1796284800,
+        "retest_close_time": null
+      },
       "shadow": {
         "version": 1,
         "range_id": "a332f9e9d085fe1bd214df202285280b9adb4b0e6d610c34d0febd1b7e02a387",
-        "last_end": 1796270400,
-        "status": "INVALIDATED",
-        "reason": "SETUP_INVALIDATED",
-        "side": "BUY",
-        "signal_end": 1795449600,
+        "last_end": 1796284800,
+        "status": "RETEST_PENDING",
+        "reason": "WAIT_FOR_RETEST",
+        "side": "SELL",
+        "signal_end": 1796284800,
         "age_candles": 0,
         "settings": {
           "retest_candles": 6,
@@ -35,18 +39,17 @@
           "range_review_hours": 168
         },
         "lower": 57778.35,
-        "upper": 62639.52,
-        "resolved_at": 1795464000
+        "upper": 62639.52
       },
       "hourly": {
         "version": 1,
         "range_id": "a332f9e9d085fe1bd214df202285280b9adb4b0e6d610c34d0febd1b7e02a387",
-        "last_end": 1796281200,
-        "status": "INVALIDATED",
-        "reason": "SETUP_INVALIDATED",
-        "side": "BUY",
-        "signal_end": 1795449600,
-        "age_candles": 3,
+        "last_end": 1796284800,
+        "status": "RETEST_PENDING",
+        "reason": "WAIT_FOR_RETEST",
+        "side": "SELL",
+        "signal_end": 1796284800,
+        "age_candles": 0,
         "settings": {
           "retest_candles": 24,
           "atr_period": 14,
@@ -59,14 +62,13 @@
         "lower": 57778.35,
         "upper": 62639.52,
         "last_bar": [
-          1796277600,
-          56836.3,
-          57633.1,
-          56073.0,
-          56997.31
+          1796281200,
+          56997.3,
+          57130.77,
+          55866.0,
+          56173.55
         ],
-        "last_4h_end": 1796270400,
-        "resolved_at": 1795464000
+        "last_4h_end": 1796284800
       }
     },
     "XAUUSD": {
@@ -75,28 +77,28 @@
       "upper": 3646.8,
       "origin": "Frozen high/low of six prior completed 4H candles; latest excluded",
       "baseline_end": 1795622400,
-      "last_end": 1796270400,
+      "last_end": 1796284800,
       "last_bar": [
-        1796256000,
-        3642.455,
-        3678.985,
-        3637.815,
-        3668.55
+        1796270400,
+        3668.495,
+        3690.69,
+        3645.37,
+        3664.495
       ],
       "setup": {
         "side": "BUY",
         "signal_end": 1796270400,
-        "retest_close_time": null
+        "retest_close_time": 1796284800
       },
       "shadow": {
         "version": 1,
         "range_id": "140ec361b57bf064df94c624450d22939e25f4386118b27ecdd749cc879a32f2",
-        "last_end": 1796270400,
-        "status": "RETEST_PENDING",
-        "reason": "WAIT_FOR_RETEST",
+        "last_end": 1796284800,
+        "status": "REJECTED",
+        "reason": "TOO_FAR_FROM_PIVOT",
         "side": "BUY",
         "signal_end": 1796270400,
-        "age_candles": 0,
+        "age_candles": 1,
         "settings": {
           "retest_candles": 6,
           "atr_period": 14,
@@ -107,12 +109,25 @@
           "range_review_hours": 168
         },
         "lower": 3484.505,
-        "upper": 3646.8
+        "upper": 3646.8,
+        "entry": 3656.3050000000003,
+        "target": 3809.0950000000003,
+        "evaluated_at": 1796286601.2657502,
+        "quote_time": 1796286609.122695,
+        "atr": 36.55892857142866,
+        "stop": 3641.714107142857,
+        "distance_atr": 0.25999120793240116,
+        "gross_rr": 10.471600435692094,
+        "rejection_reasons": [
+          "TOO_FAR_FROM_PIVOT",
+          "COSTS_NOT_CONFIGURED"
+        ],
+        "resolved_at": 1796284800
       },
       "hourly": {
         "version": 1,
         "range_id": "140ec361b57bf064df94c624450d22939e25f4386118b27ecdd749cc879a32f2",
-        "last_end": 1796281200,
+        "last_end": 1796284800,
         "status": "REJECTED",
         "reason": "ATR_UNAVAILABLE",
         "side": "BUY",
@@ -130,13 +145,13 @@
         "lower": 3484.505,
         "upper": 3646.8,
         "last_bar": [
-          1796277600,
-          3649.905,
-          3690.69,
-          3645.37,
-          3681.62
+          1796281200,
+          3681.67,
+          3689.68,
+          3659.0,
+          3664.495
         ],
-        "last_4h_end": 1796270400,
+        "last_4h_end": 1796284800,
         "retest_close_time": 1796277600,
         "entry": 3664.26,
         "target": 3809.0950000000003,
@@ -224,23 +239,27 @@
       "upper": 1770.55,
       "origin": "Frozen high/low of six prior completed 4H candles; latest excluded",
       "baseline_end": 1795233600,
-      "last_end": 1796270400,
+      "last_end": 1796284800,
       "last_bar": [
-        1796256000,
-        1647.16,
-        1670.97,
-        1646.73,
-        1663.63
+        1796270400,
+        1663.63,
+        1666.57,
+        1567.66,
+        1577.72
       ],
-      "setup": null,
+      "setup": {
+        "side": "SELL",
+        "signal_end": 1796284800,
+        "retest_close_time": null
+      },
       "shadow": {
         "version": 1,
         "range_id": "21cbf1f3fb6290f56d020abea7715467b7bb3890818cd5769ed9cd3ba49b6bf7",
-        "last_end": 1796270400,
-        "status": "INVALIDATED",
-        "reason": "SETUP_INVALIDATED",
-        "side": "BUY",
-        "signal_end": 1795449600,
+        "last_end": 1796284800,
+        "status": "RETEST_PENDING",
+        "reason": "WAIT_FOR_RETEST",
+        "side": "SELL",
+        "signal_end": 1796284800,
         "age_candles": 0,
         "settings": {
           "retest_candles": 6,
@@ -252,18 +271,17 @@
           "range_review_hours": 168
         },
         "lower": 1581.47,
-        "upper": 1770.55,
-        "resolved_at": 1795464000
+        "upper": 1770.55
       },
       "hourly": {
         "version": 1,
         "range_id": "21cbf1f3fb6290f56d020abea7715467b7bb3890818cd5769ed9cd3ba49b6bf7",
-        "last_end": 1796281200,
-        "status": "INVALIDATED",
-        "reason": "SETUP_INVALIDATED",
-        "side": "BUY",
-        "signal_end": 1795449600,
-        "age_candles": 3,
+        "last_end": 1796284800,
+        "status": "RETEST_PENDING",
+        "reason": "WAIT_FOR_RETEST",
+        "side": "SELL",
+        "signal_end": 1796284800,
+        "age_candles": 0,
         "settings": {
           "retest_candles": 24,
           "atr_period": 14,
@@ -276,14 +294,13 @@
         "lower": 1581.47,
         "upper": 1770.55,
         "last_bar": [
-          1796277600,
-          1583.52,
-          1609.43,
-          1567.66,
-          1595.72
+          1796281200,
+          1595.72,
+          1599.36,
+          1569.78,
+          1577.72
         ],
-        "last_4h_end": 1796270400,
-        "resolved_at": 1795464000
+        "last_4h_end": 1796284800
       }
     },
     "BTCUSD": {
@@ -330,34 +347,34 @@
       "upper": 87.997,
       "origin": "Frozen high/low of six prior completed 4H candles; latest excluded",
       "baseline_end": 1796198400,
-      "last_end": 1796270400,
+      "last_end": 1796284800,
       "last_bar": [
-        1796256000,
-        87.988,
-        88.395,
-        87.598,
-        87.859
+        1796270400,
+        87.864,
+        87.894,
+        87.194,
+        87.614
       ],
       "setup": null,
       "shadow": {
         "version": 1,
         "range_id": "0c1dbeab80914b42dced2ef2d6944a2468e032bae6e8807b17b62f677670c512",
-        "last_end": 1796270400,
+        "last_end": 1796284800,
         "status": "WATCHING",
         "reason": "WAIT_FOR_NEW_BREAKOUT"
       },
       "hourly": {
         "version": 1,
         "range_id": "0c1dbeab80914b42dced2ef2d6944a2468e032bae6e8807b17b62f677670c512",
-        "last_end": 1796281200,
+        "last_end": 1796284800,
         "last_bar": [
-          1796277600,
-          87.325,
-          87.753,
-          87.274,
-          87.621
+          1796281200,
+          87.626,
+          87.877,
+          87.474,
+          87.614
         ],
-        "last_4h_end": 1796270400,
+        "last_4h_end": 1796284800,
         "status": "WATCHING",
         "reason": "RANGE_CHANGED"
       }
@@ -368,19 +385,19 @@
       "upper": 7426.4,
       "origin": "Frozen high/low of six prior completed 4H candles; latest excluded",
       "baseline_end": 1795176000,
-      "last_end": 1796270400,
+      "last_end": 1796284800,
       "last_bar": [
-        1796256000,
-        7366.6,
-        7413.8,
-        7366.6,
-        7408.6
+        1796270400,
+        7409.0,
+        7415.2,
+        7387.2,
+        7392.2
       ],
       "setup": null,
       "shadow": {
         "version": 1,
         "range_id": "2838e33542b6ced9dce9300d850ae66609bba48e5cf12ac9e7a4fab9406822ba",
-        "last_end": 1796270400,
+        "last_end": 1796284800,
         "status": "REJECTED",
         "reason": "TOO_FAR_FROM_PIVOT",
         "side": "SELL",
@@ -414,15 +431,15 @@
       "hourly": {
         "version": 1,
         "range_id": "2838e33542b6ced9dce9300d850ae66609bba48e5cf12ac9e7a4fab9406822ba",
-        "last_end": 1796281200,
+        "last_end": 1796284800,
         "last_bar": [
-          1796277600,
-          7401.2,
-          7404.4,
-          7395.4,
-          7396.4
+          1796281200,
+          7396.2,
+          7399.4,
+          7387.2,
+          7392.2
         ],
-        "last_4h_end": 1796270400,
+        "last_4h_end": 1796284800,
         "status": "WATCHING",
         "reason": "HOURLY_HISTORY_GAP"
       }
