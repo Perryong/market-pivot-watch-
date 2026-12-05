@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 09:30:01 +08** / 2026-12-05 01:30:01 UTC.
+Checked **2026-12-05 10:30:01 +08** / 2026-12-05 02:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
 | Latest completed 4H close | 45,500.00 |
 | Previous completed close | 48,786.33 |
 | Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 44,131.52 at 2026-12-05 01:30:02 UTC |
-| Range low / high | 42,000.00 / 53,150.31 |
+| Current price | 44,118.02 at 2026-12-05 02:30:02 UTC |
+| Range low / high | 42,000.00 / 52,762.34 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Earlier bearish read was right: price is still below the lower pivot, and the 45140 recovery has failed. Bias remains bearish; latest 4H close 45500 is below 48611 and prior close, current 44131 below 45140, keeping 42648 in view. Key levels: 45140 resistance, 48611 invalidation, 42648 target. Risk: reclaim/hold above 45140 weakens; above 48611 invalidates. No confirmation yet.
+Prior bearish read remains right: price is still below the lower pivot and below 45140. Bias bearish; latest 4H close 45500 is below 48611 and prior close, current 44118 below 45140, so downside pressure persists toward 42648. Key levels: 45140 resistance, 48611 invalidation, 42648 target. Risk: reclaiming/holding above 45140 weakens; above 48611 invalidates. No confirmation.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
@@ -72,8 +72,8 @@ Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
 | Latest completed 4H close | 1,414.43 |
 | Previous completed close | 1,548.71 |
 | Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 1,378.32 at 2026-12-05 01:30:04 UTC |
-| Range low / high | 1,300.00 / 1,613.16 |
+| Current price | 1,396.00 at 2026-12-05 02:30:04 UTC |
+| Range low / high | 1,300.00 / 1,604.89 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -91,7 +91,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior bearish read was right: the 4H close held below the lower pivot and price has since slipped under the 1394.02 bearish target. Bias stays bearish but no new setup is confirmed; this is extended downside, not a fresh breakout. Key levels: 1529.51 near resistance, 1665.0 invalidation; downside 1394.02 then 1258.53. Risk: a 4H close above 1529.51 weakens the view; above 1665.0 invalidates it.
+Bearish read was directionally right, but the sub-1394.02 slip is not confirmed with quote at 1396.0. Bias stays bearish: latest 4H close 1414.43 is far below the 1529.51 lower pivot, price testing 1394.02 target. Key levels: 1529.51 resistance, 1394.02 then 1258.53 downside. Risk: a 4H close above 1529.51 weakens the view; above 1665.0 invalidates.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
