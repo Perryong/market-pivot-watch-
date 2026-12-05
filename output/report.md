@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 12:30:01 +08** / 2026-12-05 04:30:01 UTC.
+Checked **2026-12-05 13:30:01 +08** / 2026-12-05 05:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. Baseline only; no historical entry emitted.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 44,132.06 |
 | Previous completed close | 45,500.00 |
 | Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
-| Current price | 44,889.23 at 2026-12-05 04:30:02 UTC |
+| Current price | 45,042.00 at 2026-12-05 05:30:02 UTC |
 | Range low / high | 42,000.00 / 52,762.34 |
 
 Range definition: Provider rolling 24h range.
@@ -41,10 +41,8 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior bearish read was directionally right: 4H close fell further and price stays below 45140, though above the 42000 pivot. No new signal; bias remains bearish within range, lower closes show pressure but bounce is capped by 45140. Key levels: 45140 resistance, 42000 support, 48611/53637 invalidation. Risk: holding above 45140 weakens the view; above 48611/53637 invalidates it.
+Prior read was right: 4H close fell further and stayed below 45140 while above 42000. Bias remains bearish within range; latest lower close shows pressure, but quote bounce is capped under 45140 and no new signal. Key levels: 45140 resistance, 42000 support, 53637 invalidation. Risk: holding above 45140 weakens the view; above 53637 invalidates it.
 
-Auto re-baseline: price drifted >3% beyond the frozen pivot
-Baseline established; existing price state is not a newly observed signal
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
 Selling an existing long and opening a short are different actions. Targets are conditional; closed-bar invalidation is not a guaranteed stop-loss fill.
@@ -65,14 +63,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. Baseline only; no historical entry emitted.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,389.93 |
 | Previous completed close | 1,414.43 |
 | Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
-| Current price | 1,409.20 at 2026-12-05 04:30:04 UTC |
+| Current price | 1,413.12 at 2026-12-05 05:30:05 UTC |
 | Range low / high | 1,300.00 / 1,597.87 |
 
 Range definition: Provider rolling 24h range.
@@ -91,10 +89,8 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Last read was directionally right, though the 1394 target has been replaced by the frozen 1300-1627 range. Latest 4H close 1389.93 keeps ETH in the lower half and below 1627.41 resistance; the bounce to 1409.2 is not confirmation. Watch 1300 support and 1627.41 resistance. Risk: a 4H close above 1627.41 weakens the bearish range view.
+Previous read was right: ETH stayed within the frozen range and below 1627.41, with the bounce still unconfirmed. Bias remains neutral/range-bound; latest 4H close 1389.93 keeps price in the lower half despite quote 1413.12. Watch 1300 support and 1627.41 resistance. Risk: a 4H close above 1627.41 invalidates the bearish range lean.
 
-Auto re-baseline: price drifted >3% beyond the frozen pivot
-Baseline established; existing price state is not a newly observed signal
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
 Selling an existing long and opening a short are different actions. Targets are conditional; closed-bar invalidation is not a guaranteed stop-loss fill.
