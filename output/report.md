@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 08:30:01 +08** / 2026-12-05 00:30:01 UTC.
+Checked **2026-12-05 09:30:01 +08** / 2026-12-05 01:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
 | Latest completed 4H close | 45,500.00 |
 | Previous completed close | 48,786.33 |
 | Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 45,213.26 at 2026-12-05 00:30:02 UTC |
-| Range low / high | 42,000.00 / 53,637.54 |
+| Current price | 44,131.52 at 2026-12-05 01:30:02 UTC |
+| Range low / high | 42,000.00 / 53,150.31 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior bearish read was broadly right: price stayed under the lower pivot, though it recovered above 45140. Bias remains bearish; latest 4H close 45500 is well below 48611 lower pivot and prior close, current 45213 no reclaim. No confirmation yet. Key levels: 48611 resistance, 45140 recovery marker, 42648 bearish target. Risk: reclaim/hold above 48611 invalidates; above 45140 weakens.
+Earlier bearish read was right: price is still below the lower pivot, and the 45140 recovery has failed. Bias remains bearish; latest 4H close 45500 is below 48611 and prior close, current 44131 below 45140, keeping 42648 in view. Key levels: 45140 resistance, 48611 invalidation, 42648 target. Risk: reclaim/hold above 45140 weakens; above 48611 invalidates. No confirmation yet.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
@@ -57,7 +57,7 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): HOLD** — 4H bearish but 1H trend↓ but momentum↑
+**COMBINED (4H + 1H): SELL** — 4H bearish + 1H trend↓ + momentum↓, no support gap below
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240)
 
@@ -72,8 +72,8 @@ Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
 | Latest completed 4H close | 1,414.43 |
 | Previous completed close | 1,548.71 |
 | Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 1,417.76 at 2026-12-05 00:30:04 UTC |
-| Range low / high | 1,300.00 / 1,625.23 |
+| Current price | 1,378.32 at 2026-12-05 01:30:04 UTC |
+| Range low / high | 1,300.00 / 1,613.16 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -91,7 +91,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior bearish call was right: the latest 4H close at 1414.43 sits below the lower pivot. Bias stays bearish; price is near the 1394.02 bearish target but no new setup is confirmed. Key levels: 1529.51 near resistance, 1665.0 upper invalidation; downside 1394.02 then 1258.53. Risk: a completed 4H close above 1529.51 weakens the view, above 1665.0 invalidates it.
+Prior bearish read was right: the 4H close held below the lower pivot and price has since slipped under the 1394.02 bearish target. Bias stays bearish but no new setup is confirmed; this is extended downside, not a fresh breakout. Key levels: 1529.51 near resistance, 1665.0 invalidation; downside 1394.02 then 1258.53. Risk: a 4H close above 1529.51 weakens the view; above 1665.0 invalidates it.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
