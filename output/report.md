@@ -1,13 +1,13 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 11:30:01 +08** / 2026-12-05 03:30:01 UTC.
+Checked **2026-12-05 12:30:01 +08** / 2026-12-05 04:30:01 UTC.
 
 ## BTCUSDT
 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): HOLD** — 4H bearish but 1H trend↓ but momentum↑
+**COMBINED (4H + 1H): HOLD** — 4H neutral, no structure
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3ABTCUSDT&interval=240)
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
+Completed-candle state: **neutral**. Baseline only; no historical entry emitted.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 45,500.00 |
-| Previous completed close | 48,786.33 |
-| Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 44,427.33 at 2026-12-05 03:30:02 UTC |
+| Latest completed 4H close | 44,132.06 |
+| Previous completed close | 45,500.00 |
+| Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
+| Current price | 44,889.23 at 2026-12-05 04:30:02 UTC |
 | Range low / high | 42,000.00 / 52,762.34 |
 
 Range definition: Provider rolling 24h range.
@@ -32,16 +32,16 @@ Pivot selection: Frozen high/low of six prior completed 4H candles; latest exclu
 
 | Action | Confirmation / level | T1 / T2 |
 |---|---|---|
-| Buy entry | New 4H cross above 54,574.01, then a later completed retest and hold | 60,536.92 / 66,499.83 |
-| Sell/exit long | Completed 4H close below 54,574.01 after a bullish setup | — |
-| Short entry | New 4H cross below 48,611.10, then a later completed retest and rejection | 42,648.19 / 36,685.28 |
-| Buy/exit short | Completed 4H close above 48,611.10 after a bearish setup | — |
+| Buy entry | New 4H cross above 53,637.54, then a later completed retest and hold | 65,275.08 / 76,912.62 |
+| Sell/exit long | Completed 4H close below 53,637.54 after a bullish setup | — |
+| Short entry | New 4H cross below 42,000.00, then a later completed retest and rejection | 30,362.46 / 18,724.92 |
+| Buy/exit short | Completed 4H close above 42,000.00 after a bearish setup | — |
 
 No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous bearish read was right: price is still below the lower pivot and 45140, though no confirmation. Bias stays bearish; latest 4H close 45500 is below 48611 and prior close, current 44427 below 45140, so downside pressure persists toward 42648. Key levels: 45140 resistance, 48611 invalidation, 42648 target. Risk: reclaiming/holding above 45140 weakens; above 48611 invalidates.
+Prior bearish read was directionally right: 4H close fell further and price stays below 45140, though above the 42000 pivot. No new signal; bias remains bearish within range, lower closes show pressure but bounce is capped by 45140. Key levels: 45140 resistance, 42000 support, 48611/53637 invalidation. Risk: holding above 45140 weakens the view; above 48611/53637 invalidates it.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
@@ -57,7 +57,7 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): HOLD** — 4H bearish but 1H trend↓ but momentum↑
+**COMBINED (4H + 1H): HOLD** — 4H neutral, no structure
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240)
 
@@ -65,15 +65,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **bearish**. Baseline only; no historical entry emitted.
+Completed-candle state: **neutral**. Baseline only; no historical entry emitted.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,414.43 |
-| Previous completed close | 1,548.71 |
-| Close time | 2026-12-05 08:00:00 +08 / 2026-12-05 00:00:00 UTC |
-| Current price | 1,394.38 at 2026-12-05 03:30:04 UTC |
-| Range low / high | 1,300.00 / 1,604.89 |
+| Latest completed 4H close | 1,389.93 |
+| Previous completed close | 1,414.43 |
+| Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
+| Current price | 1,409.20 at 2026-12-05 04:30:04 UTC |
+| Range low / high | 1,300.00 / 1,597.87 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -82,16 +82,16 @@ Pivot selection: Frozen high/low of six prior completed 4H candles; latest exclu
 
 | Action | Confirmation / level | T1 / T2 |
 |---|---|---|
-| Buy entry | New 4H cross above 1,665.00, then a later completed retest and hold | 1,800.49 / 1,935.98 |
-| Sell/exit long | Completed 4H close below 1,665.00 after a bullish setup | — |
-| Short entry | New 4H cross below 1,529.51, then a later completed retest and rejection | 1,394.02 / 1,258.53 |
-| Buy/exit short | Completed 4H close above 1,529.51 after a bearish setup | — |
+| Buy entry | New 4H cross above 1,627.41, then a later completed retest and hold | 1,954.82 / 2,282.23 |
+| Sell/exit long | Completed 4H close below 1,627.41 after a bullish setup | — |
+| Short entry | New 4H cross below 1,300.00, then a later completed retest and rejection | 972.59 / 645.18 |
+| Buy/exit short | Completed 4H close above 1,300.00 after a bearish setup | — |
 
 No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-The bearish bias was directionally right, with price now essentially at the 1394.02 target rather than merely testing it. Latest 4H close 1414.43 remains well below the 1529.51 lower pivot, confirming bearish structure; quote at 1394.38 shows the target reached. Key levels: 1529.51 resistance, 1394.02 then 1258.53 downside. A 4H close back above 1529.51 weakens the view; above 1665.0 invalidates it.
+Last read was directionally right, though the 1394 target has been replaced by the frozen 1300-1627 range. Latest 4H close 1389.93 keeps ETH in the lower half and below 1627.41 resistance; the bounce to 1409.2 is not confirmation. Watch 1300 support and 1627.41 resistance. Risk: a 4H close above 1627.41 weakens the bearish range view.
 
 Auto re-baseline: price drifted >3% beyond the frozen pivot
 Baseline established; existing price state is not a newly observed signal
