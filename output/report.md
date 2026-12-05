@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 15:30:01 +08** / 2026-12-05 07:30:01 UTC.
+Checked **2026-12-05 16:30:01 +08** / 2026-12-05 08:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 44,132.06 |
-| Previous completed close | 45,500.00 |
-| Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
-| Current price | 45,133.05 at 2026-12-05 07:30:02 UTC |
+| Latest completed 4H close | 44,838.61 |
+| Previous completed close | 44,132.06 |
+| Close time | 2026-12-05 16:00:00 +08 / 2026-12-05 08:00:00 UTC |
+| Current price | 45,092.31 at 2026-12-05 08:30:02 UTC |
 | Range low / high | 42,000.00 / 52,762.34 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: the 4H close stayed below 45140 and above 42000. Bias remains bearish within the broad range; the lower close confirms pressure, while the quote is still capped just under 45140 and no new signal is confirmed. Key levels: 45140 resistance, 42000 support, 53637 invalidation. Risk: holding above 45140 weakens the view; above 53637 invalidates it.
+Previous read was broadly right: price stayed between 42000 and 45140, though the latest 4H close edged up. Bias remains bearish but pressure is easing, with price still capped under 45140 and no new signal. Watch 45140 resistance, 42000 support, 53637 invalidation. Risk: holding above 45140 weakens the bearish view; above 53637 invalidates it.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,389.93 |
-| Previous completed close | 1,414.43 |
-| Close time | 2026-12-05 12:00:00 +08 / 2026-12-05 04:00:00 UTC |
-| Current price | 1,412.91 at 2026-12-05 07:30:04 UTC |
+| Latest completed 4H close | 1,409.70 |
+| Previous completed close | 1,389.93 |
+| Close time | 2026-12-05 16:00:00 +08 / 2026-12-05 08:00:00 UTC |
+| Current price | 1,409.90 at 2026-12-05 08:30:04 UTC |
 | Range low / high | 1,300.00 / 1,597.87 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: ETH remains inside the frozen 1300–1627.41 range with no confirmed breakout. Bias stays neutral/range-bound; the latest 4H close at 1389.93 sits in the lower half even as the quote near 1412.91 shows only a bounce. Key levels are 1300 support and 1627.41 resistance. Risk: a 4H close above 1627.41 invalidates the range lean; a close below 1300 weakens it.
+Previous read was right: ETH stayed in the 1300–1627.41 range with no confirmed breakout. Bias remains neutral/range-bound; the latest 4H close at 1409.70 is a modest bounce but still in the lower half and well below resistance. Key levels remain 1300 support and 1627.41 resistance. Risk: a 4H close above 1627.41 invalidates the range lean; a close below 1300 weakens it.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -111,7 +111,7 @@ Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline uncha
 
 4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-Unexpected provider redirect; request stopped
+OANDA market closed or instrument not tradeable; no current signal
 Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## USOIL
