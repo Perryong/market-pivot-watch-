@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-06 02:30:01 +08** / 2026-12-05 18:30:01 UTC.
+Checked **2026-12-06 03:30:01 +08** / 2026-12-05 19:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 42,266.05 |
 | Previous completed close | 43,469.83 |
 | Close time | 2026-12-06 00:00:00 +08 / 2026-12-05 16:00:00 UTC |
-| Current price | 44,023.49 at 2026-12-05 18:30:02 UTC |
-| Range low / high | 40,832.87 / 50,041.96 |
+| Current price | 43,241.45 at 2026-12-05 19:30:02 UTC |
+| Range low / high | 40,832.87 / 49,565.53 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Broadly right: 42000 held and price remains in bounce/chop. Updated read: bias neutral/mildly bearish; latest 4H close 42266 sits above 42000 but far below 53637, while quote 44023 shows a support bounce, no breakout. Watch 42000 support and 53637 invalidation. Risk is false breakdown/range chop; completed loss of 42000 confirms downside, while sustained recovery away from it weakens the view.
+Broadly right: 42000 held and chop persisted, though the bounce faded. Updated read: bias neutral/mildly bearish; latest 4H close 42266 is above 42000 but far below 53637, and quote 43241 sits near lower pivot after failing to extend bounce. Watch 42000 support and 53637 invalidation. Risk is range chop/false breakdown; a completed close below 42000 confirms downside, while recovery weakens it.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -55,7 +55,7 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): HOLD** — 4H bearish but 1H trend↓ but momentum↑
+**COMBINED (4H + 1H): SELL** — 4H bearish + 1H trend↓ + momentum↓, no support gap below
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240)
 
@@ -70,8 +70,8 @@ Completed-candle state: **bearish**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,288.06 |
 | Previous completed close | 1,378.81 |
 | Close time | 2026-12-06 00:00:00 +08 / 2026-12-05 16:00:00 UTC |
-| Current price | 1,336.23 at 2026-12-05 18:30:04 UTC |
-| Range low / high | 1,243.20 / 1,564.19 |
+| Current price | 1,314.83 at 2026-12-05 19:30:04 UTC |
+| Range low / high | 1,243.20 / 1,558.65 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -90,7 +90,7 @@ Retest: not yet confirmed on a later completed bar.
 
 ### AI analysis
 
-Previous read remains broadly right: the completed 4H close is still below 1300, though quote is back above it. Bias stays bearish but unconfirmed; latest close at 1288.06 keeps price under the lower pivot while the current quote retests 1300 from above, so no new signal and confirmation is still pending. Watch 1300 and 1627.41. Risk: a completed 4H close above 1300 invalidates the bearish view.
+Previous read was right: the completed 4H close remains below 1300 while quote is above it. Bias stays bearish but unconfirmed; latest close at 1288.06 keeps price under the lower pivot, and current quote near 1314.83 is retesting 1300 from above. Watch 1300 and 1627.41. Risk: a completed 4H close above 1300 invalidates the bearish view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
