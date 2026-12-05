@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-05 19:30:01 +08** / 2026-12-05 11:30:01 UTC.
+Checked **2026-12-05 20:30:01 +08** / 2026-12-05 12:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 44,838.61 |
-| Previous completed close | 44,132.06 |
-| Close time | 2026-12-05 16:00:00 +08 / 2026-12-05 08:00:00 UTC |
-| Current price | 43,963.45 at 2026-12-05 11:30:02 UTC |
+| Latest completed 4H close | 43,469.83 |
+| Previous completed close | 44,838.61 |
+| Close time | 2026-12-05 20:00:00 +08 / 2026-12-05 12:00:00 UTC |
+| Current price | 42,128.22 at 2026-12-05 12:30:02 UTC |
 | Range low / high | 42,000.00 / 52,762.34 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price stayed below 45140 and no new signal appeared. Bias remains bearish but range-bound; the latest higher 4H close lacks follow-through as the current quote sits below it and under 45140. Watch 45140 resistance and 42000 support; a sustained hold above 45140 weakens the bearish view, while 53637 remains invalidation. Risk is another false breakout within the range.
+The prior read was right: price stayed below 45140 and is now testing 42000 support. Bias is bearish within the range; the lower 4H close and quote near the lower pivot confirm weakness. Key levels are 42000 support and 45140 resistance. A sustained break below 42000 validates downside, while reclaiming 45140 weakens the bearish view. Main risk is a false breakdown at 42000; 53637 remains invalidation.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,409.70 |
-| Previous completed close | 1,389.93 |
-| Close time | 2026-12-05 16:00:00 +08 / 2026-12-05 08:00:00 UTC |
-| Current price | 1,402.50 at 2026-12-05 11:30:04 UTC |
+| Latest completed 4H close | 1,378.81 |
+| Previous completed close | 1,409.70 |
+| Close time | 2026-12-05 20:00:00 +08 / 2026-12-05 12:00:00 UTC |
+| Current price | 1,330.50 at 2026-12-05 12:30:04 UTC |
 | Range low / high | 1,300.00 / 1,597.87 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: ETH remains range-bound with no confirmed breakout. Latest 4H close 1409.7 improved slightly and quote 1402.5 holds in the lower half, so bias stays neutral/range. Watch 1300 support and 1627.41 resistance; a 4H close outside either level invalidates the range lean.
+Previous read was broadly right: range held with no confirmed breakout, though price has slipped toward support. Bias stays neutral/range but softer; latest 4H close 1378.81 and quote 1330.5 sit in the lower half near 1300. Watch 1300 support and 1627.41 resistance; a 4H close below 1300 would invalidate the range lean and raise breakdown risk.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
