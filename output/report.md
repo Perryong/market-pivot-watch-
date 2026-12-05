@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-06 03:30:01 +08** / 2026-12-05 19:30:01 UTC.
+Checked **2026-12-06 04:30:01 +08** / 2026-12-05 20:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 42,266.05 |
-| Previous completed close | 43,469.83 |
-| Close time | 2026-12-06 00:00:00 +08 / 2026-12-05 16:00:00 UTC |
-| Current price | 43,241.45 at 2026-12-05 19:30:02 UTC |
-| Range low / high | 40,832.87 / 49,565.53 |
+| Latest completed 4H close | 43,205.80 |
+| Previous completed close | 42,266.05 |
+| Close time | 2026-12-06 04:00:00 +08 / 2026-12-05 20:00:00 UTC |
+| Current price | 43,298.54 at 2026-12-05 20:30:02 UTC |
+| Range low / high | 40,832.87 / 48,980.00 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Broadly right: 42000 held and chop persisted, though the bounce faded. Updated read: bias neutral/mildly bearish; latest 4H close 42266 is above 42000 but far below 53637, and quote 43241 sits near lower pivot after failing to extend bounce. Watch 42000 support and 53637 invalidation. Risk is range chop/false breakdown; a completed close below 42000 confirms downside, while recovery weakens it.
+That read was too bearish: 42000 held and the bounce extended rather than faded. Updated read: bias neutral/mildly constructive. Latest 4H close 43205.8 and quote 43298.5 are above 42000 but far below 53637, so this is range repair, not trend breakout. Key levels: 42000 support, 53637 upper invalidation. Main risk is chop/false move; a completed close below 42000 would invalidate the repair bias.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -55,23 +55,23 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): SELL** — 4H bearish + 1H trend↓ + momentum↓, no support gap below
+**COMBINED (4H + 1H): HOLD** — 4H neutral, no structure
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240)
 
-Shadow research: **WAIT / RETEST_PENDING — WAIT_FOR_RETEST**. Baseline unchanged; no order or fill.
+Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchanged; no order or fill.
 
-4H direction / 1H entry: **WAIT / RETEST_PENDING — WAIT_FOR_RETEST**. No order or fill.
+4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **bearish**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,288.06 |
-| Previous completed close | 1,378.81 |
-| Close time | 2026-12-06 00:00:00 +08 / 2026-12-05 16:00:00 UTC |
-| Current price | 1,314.83 at 2026-12-05 19:30:04 UTC |
-| Range low / high | 1,243.20 / 1,558.65 |
+| Latest completed 4H close | 1,312.84 |
+| Previous completed close | 1,288.06 |
+| Close time | 2026-12-06 04:00:00 +08 / 2026-12-05 20:00:00 UTC |
+| Current price | 1,319.52 at 2026-12-05 20:30:04 UTC |
+| Range low / high | 1,243.20 / 1,544.40 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -85,12 +85,14 @@ Pivot selection: Frozen high/low of six prior completed 4H candles; latest exclu
 | Short entry | New 4H cross below 1,300.00, then a later completed retest and rejection | 972.59 / 645.18 |
 | Buy/exit short | Completed 4H close above 1,300.00 after a bearish setup | — |
 
-Tracked setup: **SELL**, first confirmed 2026-12-05 16:00:00 UTC. Invalidation: completed close above 1,300.00.
-Retest: not yet confirmed on a later completed bar.
+No tracked active setup. Price state alone does not establish a new entry.
+
+Events processed this run:
+- EXIT_SHORT at 2026-12-05 20:00:00 UTC, close 1,312.84
 
 ### AI analysis
 
-Previous read was right: the completed 4H close remains below 1300 while quote is above it. Bias stays bearish but unconfirmed; latest close at 1288.06 keeps price under the lower pivot, and current quote near 1314.83 is retesting 1300 from above. Watch 1300 and 1627.41. Risk: a completed 4H close above 1300 invalidates the bearish view.
+Previous read was wrong: latest completed 4H close is 1312.84, above 1300, so bearish invalidation triggered. Bias is now neutral: price recovered above the 1300 lower pivot but remains far below 1627.41 upper pivot, with no confirmed setup. Watch 1300 as support/retest and 1627.41 as resistance. Risk: a completed 4H close back below 1300 would revive bearish bias; upside follow-through unconfirmed.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
