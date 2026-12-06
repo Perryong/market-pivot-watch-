@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-06 07:30:01 +08** / 2026-12-05 23:30:01 UTC.
+Checked **2026-12-06 08:30:01 +08** / 2026-12-06 00:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 43,205.80 |
-| Previous completed close | 42,266.05 |
-| Close time | 2026-12-06 04:00:00 +08 / 2026-12-05 20:00:00 UTC |
-| Current price | 42,660.66 at 2026-12-05 23:30:02 UTC |
-| Range low / high | 40,832.87 / 46,124.32 |
+| Latest completed 4H close | 43,078.71 |
+| Previous completed close | 43,205.80 |
+| Close time | 2026-12-06 08:00:00 +08 / 2026-12-06 00:00:00 UTC |
+| Current price | 43,278.72 at 2026-12-06 00:30:02 UTC |
+| Range low / high | 40,832.87 / 45,427.81 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: 42000 held and repair bias stayed valid. Updated read: mildly constructive range repair, latest 4H close above 42000 and higher than prior, but quote remains below 53637, so no breakout. Watch 42000 support and 53637 upper invalidation. Risk is chop/false move; a completed 4H close below 42000 would invalidate the repair view.
+Previous read was mostly right: 42000 held, but latest 4H close slipped versus prior, so repair momentum paused. Updated read: neutral-to-mildly constructive range repair above 42000; quote is just above support and far below 53637, so no breakout. Watch 42000 and 53637. A completed 4H close below 42000 invalidates the repair view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,312.84 |
-| Previous completed close | 1,288.06 |
-| Close time | 2026-12-06 04:00:00 +08 / 2026-12-05 20:00:00 UTC |
-| Current price | 1,317.61 at 2026-12-05 23:30:04 UTC |
-| Range low / high | 1,243.20 / 1,435.00 |
+| Latest completed 4H close | 1,329.78 |
+| Previous completed close | 1,312.84 |
+| Close time | 2026-12-06 08:00:00 +08 / 2026-12-06 00:00:00 UTC |
+| Current price | 1,338.57 at 2026-12-06 00:30:04 UTC |
+| Range low / high | 1,243.20 / 1,424.10 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price held above 1300 and no confirmed setup emerged. Updated read: bias neutral; latest 4H close 1312.84 and quote 1317.61 hold above lower pivot but remain far below 1627.41, so recovery lacks confirmation. Key levels: 1300 support, 1627.41 resistance. Risk: a completed 4H close below 1300 would invalidate the neutral/recovery view and revive bearish bias.
+Previous read was right: price held above 1300 and no confirmed setup emerged. Updated read: bias neutral; latest 4H close 1329.78 and quote 1338.57 stay above lower pivot 1300 but remain far below 1627.41, so recovery lacks confirmation. Key levels: 1300 support, 1627.41 resistance. Risk: a completed 4H close below 1300 would invalidate the neutral/recovery view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
