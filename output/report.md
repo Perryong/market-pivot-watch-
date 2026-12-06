@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-06 08:30:01 +08** / 2026-12-06 00:30:01 UTC.
+Checked **2026-12-06 09:30:01 +08** / 2026-12-06 01:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 43,078.71 |
 | Previous completed close | 43,205.80 |
 | Close time | 2026-12-06 08:00:00 +08 / 2026-12-06 00:00:00 UTC |
-| Current price | 43,278.72 at 2026-12-06 00:30:02 UTC |
+| Current price | 43,473.27 at 2026-12-06 01:30:02 UTC |
 | Range low / high | 40,832.87 / 45,427.81 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was mostly right: 42000 held, but latest 4H close slipped versus prior, so repair momentum paused. Updated read: neutral-to-mildly constructive range repair above 42000; quote is just above support and far below 53637, so no breakout. Watch 42000 and 53637. A completed 4H close below 42000 invalidates the repair view.
+Previous read was mostly right: 42000 held, but repair momentum paused as the latest 4H close slipped. Updated read: neutral-to-mildly constructive range repair; quote is above the latest close and 42000 but far below 53637, so no breakout. Watch 42000 support and 53637 upper pivot. A completed 4H close below 42000 invalidates the view; no confirmation yet.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,329.78 |
 | Previous completed close | 1,312.84 |
 | Close time | 2026-12-06 08:00:00 +08 / 2026-12-06 00:00:00 UTC |
-| Current price | 1,338.57 at 2026-12-06 00:30:04 UTC |
+| Current price | 1,347.76 at 2026-12-06 01:30:04 UTC |
 | Range low / high | 1,243.20 / 1,424.10 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price held above 1300 and no confirmed setup emerged. Updated read: bias neutral; latest 4H close 1329.78 and quote 1338.57 stay above lower pivot 1300 but remain far below 1627.41, so recovery lacks confirmation. Key levels: 1300 support, 1627.41 resistance. Risk: a completed 4H close below 1300 would invalidate the neutral/recovery view.
+Previous read was right: price stayed above 1300 and no confirmed setup appeared. Updated read: bias neutral; latest 4H close 1329.78 and quote 1347.76 remain above 1300 support but far below 1627.41 resistance, so recovery is still unconfirmed. Key levels: 1300 support, 1627.41 resistance. Risk: a completed 4H close below 1300 would invalidate the neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
