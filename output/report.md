@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-10 17:30:01 +08** / 2026-12-10 09:30:01 UTC.
+Checked **2026-12-10 18:30:01 +08** / 2026-12-10 10:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,7 +22,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 48,477.46 |
 | Previous completed close | 48,896.06 |
 | Close time | 2026-12-10 16:00:00 +08 / 2026-12-10 08:00:00 UTC |
-| Current price | 47,701.48 at 2026-12-10 09:30:02 UTC |
+| Current price | 47,888.04 at 2026-12-10 10:30:02 UTC |
 | Range low / high | 47,505.40 / 51,100.24 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: price is still inside the frozen pivots and neutrality holds. Updated read: bias neutral; latest 4H close softened and quote sits below it, but both remain within 42000–53637.54, so range rotation persists. Key levels are 42000 and 53637.54. Risk: a completed 4H close outside either pivot would invalidate neutrality.
+That read was right: price remains inside the frozen pivots and neutrality holds. Updated read: bias neutral; the latest 4H close softened and quote sits below it, but both stay within 42000–53637.54, so range rotation persists. Key levels are 42000 and 53637.54. Risk: a completed 4H close outside either pivot would invalidate neutrality.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,8 +70,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,481.61 |
 | Previous completed close | 1,481.08 |
 | Close time | 2026-12-10 16:00:00 +08 / 2026-12-10 08:00:00 UTC |
-| Current price | 1,458.56 at 2026-12-10 09:30:04 UTC |
-| Range low / high | 1,435.00 / 1,541.74 |
+| Current price | 1,465.31 at 2026-12-10 10:30:04 UTC |
+| Range low / high | 1,440.00 / 1,541.74 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price stayed inside the frozen pivots and no break was confirmed. Updated read: neutral bias persists; latest 4H close 1481.61 is flat and quote 1458.56 remains within 1300-1627.41, so price action is range-bound and the 1H setup stays invalidated. Key levels: 1300 and 1627.41. Risk: whipsaw; a completed 4H close outside either level invalidates neutrality.
+Previous read was right: price remains inside the frozen pivots and neutrality holds. Updated read: bias stays neutral; latest 4H close 1481.61 is flat and quote 1465.31 is still range-bound within 1300-1627.41, so the 1H setup remains invalidated. Key levels: 1300 and 1627.41. Risk: whipsaw; a completed 4H close outside either level invalidates neutrality.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -118,7 +118,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 3,766.09 |
 | Previous completed close | 3,778.59 |
 | Close time | 2026-12-10 16:00:00 +08 / 2026-12-10 08:00:00 UTC |
-| Current price | 3,765.32 at 2026-12-10 09:30:06 UTC |
+| Current price | 3,771.88 at 2026-12-10 10:30:08 UTC |
 | Range low / high | 3,717.66 / 3,854.38 |
 
 Range definition: Last six completed 4H candles, 2026-12-09T08:00:00Z to 2026-12-10T08:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -137,7 +137,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous soft-bias read remains broadly right: price is still below the 3778.105 pivot. Bias stays neutral-to-soft; latest close/quote near 3766 show failed recovery and no bullish confirmation. Key levels: 3778.105 resistance, 3637.815 support. Risk: a 4H close back above 3778.105 would invalidate the soft view.
+That read held: price is still below 3778.105 and the latest 4H close at 3766.095 shows no bullish confirmation. Bias remains neutral-to-soft; the rebound to 3771.88 is still below the upper pivot, so recovery lacks confirmation. Key levels: 3778.105 resistance and 3637.815 support. Risk: a 4H close back above 3778.105 would invalidate the soft view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -151,7 +151,7 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): SELL** — 4H bearish + 1H trend↓ + momentum↓, no support gap below
+**COMBINED (4H + 1H): HOLD** — 4H bearish but 1H trend↑ + momentum↑ but bearish gap overhead
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=OANDA%3AWTICOUSD&interval=240)
 
@@ -166,7 +166,7 @@ Completed-candle state: **bearish**. No new 4H candle since the previous check.
 | Latest completed 4H close | 82.59 |
 | Previous completed close | 82.42 |
 | Close time | 2026-12-10 16:00:00 +08 / 2026-12-10 08:00:00 UTC |
-| Current price | 82.60 at 2026-12-10 09:30:08 UTC |
+| Current price | 83.06 at 2026-12-10 10:30:12 UTC |
 | Range low / high | 81.71 / 83.88 |
 
 Range definition: Last six completed 4H candles, 2026-12-09T08:00:00Z to 2026-12-10T08:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -186,7 +186,7 @@ Retest: confirmed on a later completed bar at 2026-12-07 20:00:00 UTC; this is n
 
 ### AI analysis
 
-Previous read was right: price remains below 83.578 and bearish structure held. Updated: bias stays bearish; latest 4H close 82.594 and quote 82.596 are still under the lower pivot, with price consolidating near 82.4-82.6. Key levels: 83.578 invalidation; downside references 79.159 and 74.740. Risk: a completed 4H close above 83.578 would negate the bearish view.
+Previous read was mostly right: price stayed below 83.578 and bearish structure held, though the quote has firmed toward the pivot. Bias stays bearish; latest 4H close 82.594 remains under the lower pivot, with quote 83.062 pressing it without confirmation. Key levels: 83.578 invalidation; downside references 79.159 and 74.740. Risk: a completed 4H close above 83.578 would negate the bearish view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -215,7 +215,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 7,214.40 |
 | Previous completed close | 7,210.80 |
 | Close time | 2026-12-10 16:00:00 +08 / 2026-12-10 08:00:00 UTC |
-| Current price | 7,205.85 at 2026-12-10 09:30:09 UTC |
+| Current price | 7,212.85 at 2026-12-10 10:30:17 UTC |
 | Range low / high | 7,131.50 / 7,296.60 |
 
 Range definition: Last six completed 4H candles, 2026-12-09T08:00:00Z to 2026-12-10T08:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -234,7 +234,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior neutral/soft read was right: price remains inside pivots and no break is confirmed. Updated read: bias stays neutral/soft; latest 4H close 7214.4 is rangebound and current quote 7205.85 sits nearer 7130.2 support without confirming a breakdown. Key levels remain 7130.2 and 7426.4. Risk: a decisive 4H close outside either pivot invalidates the neutral view.
+Previous neutral/soft read was right: price stayed inside pivots and no break was confirmed. Updated read: bias remains neutral; latest 4H close 7214.4 is flat/rangebound and current 7212.85 is still inside 7130.2-7426.4, nearer lower support but unbroken. Key levels are 7130.2 and 7426.4; a decisive 4H close outside either invalidates the neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
