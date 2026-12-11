@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-11 13:30:01 +08** / 2026-12-11 05:30:01 UTC.
+Checked **2026-12-11 14:30:01 +08** / 2026-12-11 06:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 46,646.38 |
 | Previous completed close | 46,920.25 |
 | Close time | 2026-12-11 12:00:00 +08 / 2026-12-11 04:00:00 UTC |
-| Current price | 46,671.66 at 2026-12-11 05:30:02 UTC |
-| Range low / high | 46,397.13 / 48,886.00 |
+| Current price | 46,629.74 at 2026-12-11 06:30:02 UTC |
+| Range low / high | 46,397.13 / 48,883.20 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutral range with downward drift persisted. Latest 4H close 46646.38 is lower than prior 46920.25 but still inside 42000-53637.54 and below 48240.18 cap, so no confirmed breakout. Bias stays neutral/range-bound with downward drift. Key levels: 48240.18 cap, 42000 lower, 53637.54 upper. Risk: a completed 4H close outside 42000-53637.54 invalidates neutrality.
+Previous read was right: neutral range with downward drift held. Latest 4H close is lower and remains inside 42000-53637.54, with recent 48240.18 acting as overhead reference; no confirmed breakout. Bias stays neutral/range-bound with downward drift. Key levels: 48240.18, 42000 lower, 53637.54 upper. Risk: a completed 4H close outside 42000-53637.54 invalidates neutrality.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,7 +70,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,449.09 |
 | Previous completed close | 1,449.36 |
 | Close time | 2026-12-11 12:00:00 +08 / 2026-12-11 04:00:00 UTC |
-| Current price | 1,448.01 at 2026-12-11 05:30:04 UTC |
+| Current price | 1,442.56 at 2026-12-11 06:30:04 UTC |
 | Range low / high | 1,437.11 / 1,494.52 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutrality held inside the frozen pivots. Bias remains neutral; latest 4H close 1449.09 and quote 1448.01 sit mid-range after mild drift lower, with no active setup and 1H invalidated. Key levels: 1300.0 and 1627.41. Risk is whipsaw; a completed 4H close outside either invalidates neutrality.
+Previous read was right: neutrality held and no setup emerged. Bias stays neutral; latest 4H close 1449.09 and quote 1442.56 remain mid-range inside frozen pivots after mild drift lower, with 1H still invalidated. Key levels: 1300.0 and 1627.41. Risk is whipsaw; a completed 4H close outside either invalidates neutrality.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -118,7 +118,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 3,646.33 |
 | Previous completed close | 3,665.95 |
 | Close time | 2026-12-11 12:00:00 +08 / 2026-12-11 04:00:00 UTC |
-| Current price | 3,654.78 at 2026-12-11 05:30:08 UTC |
+| Current price | 3,649.43 at 2026-12-11 06:30:05 UTC |
 | Range low / high | 3,642.50 / 3,831.87 |
 
 Range definition: Last six completed 4H candles, 2026-12-10T04:00:00Z to 2026-12-11T04:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -137,7 +137,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: price is still above 3637.8 and no new signal has emerged. Bias stays neutral-to-bearish; latest 4H close at 3646.33 is below the prior close and quote near 3655 keeps pressure on 3637.8 support. Key levels: 3637.8 lower pivot, 3699/3735 near-term resistance, 3778.1 upper. Risk: reclaiming 3699/3735 weakens the bearish view; losing 3637.8 reinforces downside.
+That read remains broadly right: price is still above 3637.8 and no new signal has emerged. Bias stays neutral-to-bearish; latest 4H close 3646.33 is below prior 3665.95 and quote near 3649 keeps pressure on lower pivot. Key levels: 3637.8 support, 3699/3735 resistance, 3778.1 upper. Risk: reclaiming 3699/3735 weakens bearish view; losing 3637.8 reinforces downside.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -166,7 +166,7 @@ Completed-candle state: **bearish**. No new 4H candle since the previous check.
 | Latest completed 4H close | 80.45 |
 | Previous completed close | 81.53 |
 | Close time | 2026-12-11 12:00:00 +08 / 2026-12-11 04:00:00 UTC |
-| Current price | 79.90 at 2026-12-11 05:30:09 UTC |
+| Current price | 79.71 at 2026-12-11 06:30:09 UTC |
 | Range low / high | 80.45 / 83.59 |
 
 Range definition: Last six completed 4H candles, 2026-12-10T04:00:00Z to 2026-12-11T04:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -185,7 +185,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior bearish read was right: price extended lower under the lower pivot. Bias stays bearish; latest 4H close 80.452 and quote 79.90 remain below 81.506, nearing bearish T1 79.417. Key levels: 81.506 near-term risk, 83.595 invalidation; a 4H close back above 81.506 would weaken the view.
+Prior bearish read was right: price remains under the lower pivot and closer to bearish T1. Bias stays bearish; latest 4H close 80.452 and quote 79.713 are below 81.506, pressing toward 79.417 with no new confirmation. Key levels: 81.506 near-term risk, 83.595 invalidation; a 4H close back above 81.506 would weaken the bearish view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -214,7 +214,7 @@ Completed-candle state: **bearish**. No new 4H candle since the previous check.
 | Latest completed 4H close | 7,028.40 |
 | Previous completed close | 7,029.60 |
 | Close time | 2026-12-11 12:00:00 +08 / 2026-12-11 04:00:00 UTC |
-| Current price | 7,022.25 at 2026-12-11 05:30:12 UTC |
+| Current price | 7,012.35 at 2026-12-11 06:30:13 UTC |
 | Range low / high | 7,010.80 / 7,268.30 |
 
 Range definition: Last six completed 4H candles, 2026-12-10T04:00:00Z to 2026-12-11T04:00:00Z (24h elapsed; gaps not filled; not rolling live 24h).
@@ -234,7 +234,7 @@ Retest: confirmed on a later completed bar at 2026-12-10 20:00:00 UTC; this is n
 
 ### AI analysis
 
-Previous bearish read was right; price remains below 7130.2 with a marginally lower completed 4H close. Bias stays bearish. Latest action is still sub-pivot and lacks 1H confirmation, so downside structure is intact but momentum is weak. Key levels: cap 7130.2; bearish levels 6834.0 and 6537.8. Risk: a completed 4H close above 7130.2 invalidates the bearish view.
+Previous read was right: price stayed sub-7130.2 and made a lower 4H close. Bias remains bearish; latest action below the pivot keeps downside structure intact, though 1H confirmation is still lacking and momentum is weak. Key cap is 7130.2; bearish levels are 6834.0 and 6537.8. Risk: a completed 4H close above 7130.2 invalidates the bearish view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
