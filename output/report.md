@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-12 22:30:01 +08** / 2026-12-12 14:30:01 UTC.
+Checked **2026-12-12 23:30:01 +08** / 2026-12-12 15:30:01 UTC.
 
 ## BTCUSDT
 
@@ -22,8 +22,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 47,667.97 |
 | Previous completed close | 47,491.45 |
 | Close time | 2026-12-12 20:00:00 +08 / 2026-12-12 12:00:00 UTC |
-| Current price | 48,148.36 at 2026-12-12 14:30:02 UTC |
-| Range low / high | 45,649.23 / 48,215.65 |
+| Current price | 48,207.15 at 2026-12-12 15:30:02 UTC |
+| Range low / high | 46,188.75 / 48,287.99 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: support held and upward drift continued. Bias stays neutral with mild upward drift; latest 4H close and quote are higher, still inside frozen range above 46946 and below 53637.54, so no breakout. Watch 46946 then 46304 as support and 53637.54 as upper. Risk: a 4H close below 46946, especially 46304, would invalidate drift and revive rejection.
+Previous read was right: support held and drift continued. Bias remains neutral with mild upward drift; latest 4H close and quote are higher, still inside frozen range above 46946 and below 53637.54, so no breakout. Watch 46946 then 46304 as support and 53637.54 as upper. Risk: a 4H close below 46946, especially 46304, would invalidate drift and revive rejection.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,8 +70,8 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,463.91 |
 | Previous completed close | 1,459.59 |
 | Close time | 2026-12-12 20:00:00 +08 / 2026-12-12 12:00:00 UTC |
-| Current price | 1,474.22 at 2026-12-12 14:30:04 UTC |
-| Range low / high | 1,411.77 / 1,476.79 |
+| Current price | 1,474.58 at 2026-12-12 15:30:04 UTC |
+| Range low / high | 1,428.14 / 1,479.44 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: price remains rangebound inside the frozen pivots with mild upward drift. Bias stays neutral; latest completed 4H close and quote are still mid-range, showing no confirmed breakout. Key levels are 1300.0 and 1627.41; a completed 4H close outside either would invalidate the neutral view. Risk is whipsaw or false breakout before confirmation.
+That read was right: price remains rangebound inside the frozen pivots with mild upward drift. Bias stays neutral; latest 4H close 1463.91 and quote 1474.58 are still mid-range, so no confirmed breakout. Key levels are 1300.0 and 1627.41; a completed 4H close outside either would invalidate the neutral view. Risk is whipsaw or false breakout before confirmation.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -111,7 +111,7 @@ Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline uncha
 
 4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-OANDA market closed or instrument not tradeable; no current signal
+Provider HTTP 401; check entitlement, region and rate limits
 Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## USOIL
@@ -127,7 +127,7 @@ Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline uncha
 
 4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-OANDA market closed or instrument not tradeable; no current signal
+Provider HTTP 401; check entitlement, region and rate limits
 Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## SPX500
@@ -143,7 +143,7 @@ Shadow research: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. Baseline uncha
 
 4H direction / 1H entry: **WAIT / DATA_UNAVAILABLE — UNVERIFIED_DATA**. No order or fill.
 
-OANDA market closed or instrument not tradeable; no current signal
+Provider HTTP 401; check entitlement, region and rate limits
 Exact completed 4H close, current price, range and active setup cannot be verified. No BUY/SELL signal issued.
 
 ## TradingView drawings
