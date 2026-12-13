@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-13 23:30:01 +08** / 2026-12-13 15:30:01 UTC.
+Checked **2026-12-14 00:30:01 +08** / 2026-12-13 16:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 47,682.11 |
-| Previous completed close | 48,656.86 |
-| Close time | 2026-12-13 20:00:00 +08 / 2026-12-13 12:00:00 UTC |
-| Current price | 47,868.41 at 2026-12-13 15:30:02 UTC |
+| Latest completed 4H close | 47,861.15 |
+| Previous completed close | 47,682.11 |
+| Close time | 2026-12-14 00:00:00 +08 / 2026-12-13 16:00:00 UTC |
+| Current price | 47,748.34 at 2026-12-13 16:30:02 UTC |
 | Range low / high | 47,405.13 / 48,745.12 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: price remains inside frozen pivots and below 48656.86, with no breakout confirmation. Bias stays neutral/choppy; latest 4H close 47682.11 and quote 47868.41 show only mild rebound, not momentum shift. Key levels: 42000 lower, 53637.54 upper, 48656.86 near-term reference. Risk: decisive close outside pivots or above reference invalidates neutral.
+Previous read was right: no breakout, still range-bound below 48656.86. Bias stays neutral/choppy; latest 4H close edged up to 47861.15 but quote 47748.34 slipped, still inside frozen 42000-53637.54 pivots and below 48656.86. Key levels: 48656.86 near-term, 42000 lower, 53637.54 upper. Risk: decisive close outside pivots or above 48656.86 invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,474.76 |
-| Previous completed close | 1,493.07 |
-| Close time | 2026-12-13 20:00:00 +08 / 2026-12-13 12:00:00 UTC |
-| Current price | 1,480.80 at 2026-12-13 15:30:04 UTC |
+| Latest completed 4H close | 1,481.47 |
+| Previous completed close | 1,474.76 |
+| Close time | 2026-12-14 00:00:00 +08 / 2026-12-13 16:00:00 UTC |
+| Current price | 1,474.93 at 2026-12-13 16:30:04 UTC |
 | Range low / high | 1,451.89 / 1,497.80 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-That read was right: ETH is still neutral and unconfirmed mid-range between 1300.0 and 1627.41. The latest 4H close fell from 1493.07 to 1474.76 while the quote at 1480.8 sits just above it, so price action remains non-directional and no setup is active. Watch 1300.0 and 1627.41; risk is range whipsaw, and a completed 4H close outside either level would invalidate the neutral view.
+That read was right: ETH remains neutral and unconfirmed mid-range with no active setup. Latest 4H close edged up to 1481.47, but the quote near 1474.93 keeps price action non-directional between frozen pivots. Key levels are 1300.0 support and 1627.41 resistance. Risk is range whipsaw; a completed 4H close outside either level would invalidate the neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
