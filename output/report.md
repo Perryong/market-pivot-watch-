@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-15 03:30:01 +08** / 2026-12-14 19:30:01 UTC.
+Checked **2026-12-15 04:30:01 +08** / 2026-12-14 20:30:01 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 47,001.45 |
-| Previous completed close | 46,892.90 |
-| Close time | 2026-12-15 00:00:00 +08 / 2026-12-14 16:00:00 UTC |
-| Current price | 46,724.50 at 2026-12-14 19:30:02 UTC |
-| Range low / high | 46,462.80 / 48,057.23 |
+| Latest completed 4H close | 46,808.32 |
+| Previous completed close | 47,001.45 |
+| Close time | 2026-12-15 04:00:00 +08 / 2026-12-14 20:00:00 UTC |
+| Current price | 46,615.60 at 2026-12-14 20:30:02 UTC |
+| Range low / high | 46,462.80 / 48,032.47 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutral range held and price stayed inside pivots. Bias remains neutral/drifting; latest 4H close 47001.45 edged up, but quote 46724.5 is still below 48656.86 and inside 42000-53637.54, so no confirmed breakout. Key levels: 48656.86 near-term, pivots 42000 and 53637.54. Risk: decisive close above 48656.86 or outside pivots invalidates neutral view.
+Previous read was broadly right: range held and no breakout, though drift tilted lower. Bias neutral/soft; latest 4H close 46808.32 fell and quote 46615.6 remains below 48656.86 and inside 42000-53637.54, so no confirmed move. Watch 48656.86 near-term, pivots 42000/53637.54. Risk: decisive close above 48656.86 or outside pivots invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,458.97 |
-| Previous completed close | 1,453.00 |
-| Close time | 2026-12-15 00:00:00 +08 / 2026-12-14 16:00:00 UTC |
-| Current price | 1,445.99 at 2026-12-14 19:30:04 UTC |
+| Latest completed 4H close | 1,447.41 |
+| Previous completed close | 1,458.97 |
+| Close time | 2026-12-15 04:00:00 +08 / 2026-12-14 20:00:00 UTC |
+| Current price | 1,438.04 at 2026-12-14 20:30:03 UTC |
 | Range low / high | 1,434.56 / 1,490.31 |
 
 Range definition: Provider rolling 24h range.
@@ -89,9 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read remains right: range held, no pivot tested, neutral intact.
-
-Bias stays neutral; latest 4H close 1458.97 sits inside 1300.0-1627.41, while current quote 1445.99 is lower but not a confirmed break. Key levels remain 1300.0 and 1627.41. Risk is continued range whipsaw; a completed 4H close outside either pivot would invalidate neutral.
+Previous read was right: range held and no pivot was tested. Bias stays neutral; latest 4H close 1447.41 and quote 1438.04 remain inside 1300.0-1627.41, with no confirmed break despite softer drift. Key levels are 1300.0 and 1627.41. Risk is continued range whipsaw; a completed 4H close outside either pivot would invalidate neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
