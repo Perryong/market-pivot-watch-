@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-18 15:30:22 +08** / 2026-12-18 07:30:22 UTC.
+Checked **2026-12-18 16:30:22 +08** / 2026-12-18 08:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 44,743.20 |
-| Previous completed close | 44,843.37 |
-| Close time | 2026-12-18 12:00:00 +08 / 2026-12-18 04:00:00 UTC |
-| Current price | 44,812.12 at 2026-12-18 07:30:23 UTC |
+| Latest completed 4H close | 44,831.15 |
+| Previous completed close | 44,743.20 |
+| Close time | 2026-12-18 16:00:00 +08 / 2026-12-18 08:00:00 UTC |
+| Current price | 44,677.61 at 2026-12-18 08:30:23 UTC |
 | Range low / high | 44,343.18 / 46,493.32 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: range held and price slipped modestly without testing 42,000. Neutral bias remains: latest 4H close edged lower while quote sits modestly above it, still inside the frozen range. Key levels: 42,000 support; 53,637.54 resistance. Risk: decisive 4H close below 42,000 invalidates neutral; upside needs confirmed close above resistance.
+Partly right: range held and 42,000 untested, but latest 4H close edged higher and quote now sits below it. Bias neutral: price remains mid-range; close near prior close and quote slightly softer, so no breakout confirmation. Key levels: 42,000 support; 53,637.54 resistance. Risk: decisive 4H close below 42,000 invalidates neutral; upside needs confirmed close above resistance.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,428.54 |
-| Previous completed close | 1,437.69 |
-| Close time | 2026-12-18 12:00:00 +08 / 2026-12-18 04:00:00 UTC |
-| Current price | 1,429.29 at 2026-12-18 07:30:23 UTC |
+| Latest completed 4H close | 1,431.72 |
+| Previous completed close | 1,428.54 |
+| Close time | 2026-12-18 16:00:00 +08 / 2026-12-18 08:00:00 UTC |
+| Current price | 1,431.40 at 2026-12-18 08:30:24 UTC |
 | Range low / high | 1,400.92 / 1,508.54 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior neutral/wait read remains right: price is still mid-range with 1H/shadow invalidated. Updated bias neutral; latest 4H close 1428.54 and quote 1429.29 sit inside 1300.0-1627.41 after a pullback from 1488.80, with no pivot break. Key levels remain 1300.0 and 1627.41. Risk is a fast break/retest of 1300.0; a completed 4H close outside either pivot invalidates the neutral view.
+Prior neutral/wait read was right: price remains mid-range with no pivot break. Updated bias neutral; latest 4H close 1431.72 and quote 1431.4 sit inside 1300.0-1627.41 after pullback from 1488.80. Key levels remain 1300.0 and 1627.41. Risk is fast break/retest of 1300.0; completed 4H close outside either pivot invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
