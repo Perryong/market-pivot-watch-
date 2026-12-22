@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-23 04:30:22 +08** / 2026-12-22 20:30:22 UTC.
+Checked **2026-12-23 05:30:22 +08** / 2026-12-22 21:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 45,443.09 |
 | Previous completed close | 45,562.22 |
 | Close time | 2026-12-23 04:00:00 +08 / 2026-12-22 20:00:00 UTC |
-| Current price | 46,427.12 at 2026-12-22 20:30:23 UTC |
-| Range low / high | 44,530.46 / 46,658.00 |
+| Current price | 47,860.42 at 2026-12-22 21:30:23 UTC |
+| Range low / high | 44,640.09 / 47,938.00 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price remains inside frozen pivots and neutral chop persists. Updated: neutral bias holds; latest 4H close 45443.09 edged lower and quote 46427.12 is still inside 42000-53637.54, so no confirmed breakout. Key levels: 42000 lower, 53637.54 upper. Risk is whipsaw; a decisive 4H close outside either would invalidate neutral.
+Previous read was right: neutral range held, no confirmed breakout. Updated: bias neutral; latest 4H close 45443.09 remains inside frozen pivots and quote 47860.42 is still within 42000-53637.54, so chop not confirmation. Key levels: 42000 lower, 53637.54 upper. Risk is whipsaw; a decisive 4H close outside either invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,482.52 |
 | Previous completed close | 1,476.02 |
 | Close time | 2026-12-23 04:00:00 +08 / 2026-12-22 20:00:00 UTC |
-| Current price | 1,502.37 at 2026-12-22 20:30:24 UTC |
-| Range low / high | 1,446.31 / 1,515.00 |
+| Current price | 1,539.18 at 2026-12-22 21:30:24 UTC |
+| Range low / high | 1,446.31 / 1,542.00 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutral held inside frozen pivots. Updated: neutral bias persists; latest completed 4H close 1482.52 and quote 1502.37 remain mid-range between 1300.0 and 1627.41, with only mild upward drift, so no confirmed direction; 1H WAIT/invalidated. Key levels 1300.0 and 1627.41. Risk fast pivot retest; completed 4H close outside either invalidates neutral.
+Prior read was right: neutral held inside frozen pivots. Updated: neutral bias persists; latest completed 4H close 1482.52 and quote 1539.18 remain mid-range between 1300.0 and 1627.41, with mild upward drift but no confirmed direction; 1H WAIT/invalidated. Key levels 1300.0 and 1627.41. Risk fast pivot retest; completed 4H close outside either invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
