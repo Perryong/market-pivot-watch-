@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-23 07:30:22 +08** / 2026-12-22 23:30:22 UTC.
+Checked **2026-12-23 08:30:22 +08** / 2026-12-23 00:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 45,443.09 |
-| Previous completed close | 45,562.22 |
-| Close time | 2026-12-23 04:00:00 +08 / 2026-12-22 20:00:00 UTC |
-| Current price | 48,186.41 at 2026-12-22 23:30:23 UTC |
+| Latest completed 4H close | 48,033.77 |
+| Previous completed close | 45,443.09 |
+| Close time | 2026-12-23 08:00:00 +08 / 2026-12-23 00:00:00 UTC |
+| Current price | 47,595.50 at 2026-12-23 00:30:23 UTC |
 | Range low / high | 44,640.09 / 49,588.00 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutral range held and no confirmed breakout. Updated: bias neutral; latest 4H close 45443.09 and quote 48186 remain inside frozen 42000-53637.54, so chop not confirmation. Key levels: 42000 lower, 53637.54 upper. Risk is whipsaw; a decisive 4H close outside either invalidates neutral.
+Previous read was right: the range held and no breakout was confirmed. Updated: bias neutral; latest 4H close 48033.77 and quote 47595.5 are still inside frozen 42000-53637.54, so the upside push is not confirmation. Key levels: 42000 lower, 53637.54 upper. Risk is whipsaw; a decisive 4H close outside either invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,482.52 |
-| Previous completed close | 1,476.02 |
-| Close time | 2026-12-23 04:00:00 +08 / 2026-12-22 20:00:00 UTC |
-| Current price | 1,549.62 at 2026-12-22 23:30:25 UTC |
+| Latest completed 4H close | 1,546.79 |
+| Previous completed close | 1,482.52 |
+| Close time | 2026-12-23 08:00:00 +08 / 2026-12-23 00:00:00 UTC |
+| Current price | 1,533.37 at 2026-12-23 00:30:24 UTC |
 | Range low / high | 1,446.31 / 1,584.57 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right: neutral held inside pivots; quote rose toward upper pivot but no close confirmed. Updated: bias neutral. Quote 1549.62 nearer upper pivot 1627.41, but latest completed 4H close 1482.52 remains mid-range, so action is drift, not direction; 1H WAIT/invalidated. Key levels 1300.0 and 1627.41. Risk is rejection/fast retest; completed 4H close outside either invalidates neutral.
+Prior read was right: neutral held inside pivots and no close confirmed above upper. Updated: bias neutral. Quote 1533.37 sits below upper pivot 1627.41 after completed 4H close 1546.79, still inside range; this is upward drift/testing, not confirmed direction. 1H WAIT/invalidated. Key levels 1300.0 and 1627.41. Risk is rejection or fast retest; completed 4H close outside either invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
