@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-25 19:30:22 +08** / 2026-12-25 11:30:22 UTC.
+Checked **2026-12-25 20:30:22 +08** / 2026-12-25 12:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 49,836.98 |
-| Previous completed close | 49,372.75 |
-| Close time | 2026-12-25 16:00:00 +08 / 2026-12-25 08:00:00 UTC |
-| Current price | 50,231.45 at 2026-12-25 11:30:23 UTC |
+| Latest completed 4H close | 50,343.18 |
+| Previous completed close | 49,836.98 |
+| Close time | 2026-12-25 20:00:00 +08 / 2026-12-25 12:00:00 UTC |
+| Current price | 50,398.56 at 2026-12-25 12:30:23 UTC |
 | Range low / high | 48,155.23 / 50,704.68 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price remains inside the frozen pivots with no confirmed breakout. Updated read: bias stays neutral; latest 4H close and quote edged higher but remain well inside 42000 and 53637.54, so no breakout is confirmed. Key levels remain 42000 and 53637.54. Risk is range whipsaw; view invalidates on a decisive 4H close outside either pivot.
+Previous read was right: price remains inside frozen pivots with no confirmed breakout. Updated read: bias stays neutral; latest 4H close and quote edged higher but remain well inside 42000 and 53637.54, so no breakout confirmed. Key levels remain 42000 and 53637.54. Risk is range whipsaw; view invalidates on decisive 4H close outside either pivot.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,14 +63,14 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,577.61 |
-| Previous completed close | 1,565.00 |
-| Close time | 2026-12-25 16:00:00 +08 / 2026-12-25 08:00:00 UTC |
-| Current price | 1,605.59 at 2026-12-25 11:30:24 UTC |
+| Latest completed 4H close | 1,610.17 |
+| Previous completed close | 1,577.61 |
+| Close time | 2026-12-25 20:00:00 +08 / 2026-12-25 12:00:00 UTC |
+| Current price | 1,612.86 at 2026-12-25 12:30:24 UTC |
 | Range low / high | 1,526.40 / 1,625.73 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read remains right: no breakout, price still between the frozen pivots. Updated read: neutral bias; latest 4H close 1577.61 and quote 1605.59 remain below upper 1627.41, so firmness is unconfirmed and action is still WAIT. Key levels are 1300.0 and 1627.41. Risk is rejection or a fast retest; a completed 4H close outside either pivot invalidates the neutral view.
+Previous read was right: price stayed below upper pivot and no breakout confirmed. Updated read: neutral bias; latest 4H close 1610.17 and quote 1612.86 are firmer but still below upper 1627.41, so action remains WAIT. Key levels are 1300.0 and 1627.41. Risk is rejection or fast retest; a completed 4H close outside either pivot invalidates the neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
