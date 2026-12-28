@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-28 21:30:16 +08** / 2026-12-28 13:30:16 UTC.
+Checked **2026-12-28 22:30:22 +08** / 2026-12-28 14:30:22 UTC.
 
 ## BTCUSDT
 
@@ -22,7 +22,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 48,152.40 |
 | Previous completed close | 48,008.42 |
 | Close time | 2026-12-28 20:00:00 +08 / 2026-12-28 12:00:00 UTC |
-| Current price | 48,573.37 at 2026-12-28 13:30:17 UTC |
+| Current price | 48,595.47 at 2026-12-28 14:30:23 UTC |
 | Range low / high | 47,676.34 / 50,419.29 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right: downside stayed contained and no confirmed breakdown occurred. Updated: neutral bias; latest 4H close 48,152.4 edged up from 48,008.42, while quote 48,573.37 is higher but still mid-range with no pivot breakout. Key levels: 42,000 and 53,637.54; a decisive 4H close outside either invalidates neutral. Risk: range whipsaw/false breakout.
+Prior read was right: neutral call held, downside contained, no pivot breakout. Updated: neutral bias; latest 4H close 48,152.4 is mid-range below 53,637.54 and above 42,000, while quote 48,595.47 is slightly higher but unconfirmed. Key levels 42,000 and 53,637.54; decisive 4H close outside either invalidates neutral. Risk: range whipsaw/false breakout.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,7 +70,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,528.95 |
 | Previous completed close | 1,531.21 |
 | Close time | 2026-12-28 20:00:00 +08 / 2026-12-28 12:00:00 UTC |
-| Current price | 1,540.36 at 2026-12-28 13:30:18 UTC |
+| Current price | 1,542.64 at 2026-12-28 14:30:24 UTC |
 | Range low / high | 1,521.80 / 1,617.99 |
 
 Range definition: Provider rolling 24h range.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: no pivot break, neutral chop persists. Updated: neutral bias intact; 4H closes slipped from 1591 to 1528.95 while quote 1540.36, still well inside frozen 1300.0-1627.41 pivots, so drift lower without confirming trend. Key levels 1300.0 and 1627.41. Risk continued chop; a completed 4H close outside either pivot invalidates neutral view.
+Previous read was right: no pivot break, neutral chop persisted. Updated: neutral bias intact; 4H closes eased to 1528.95 while quote 1542.64 remains well inside frozen 1300.0-1627.41 pivots, so drift lower without trend confirmation. Key levels 1300.0 and 1627.41. Risk continued chop; a completed 4H close outside either pivot invalidates neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
