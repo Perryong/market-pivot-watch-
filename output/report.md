@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-29 08:30:22 +08** / 2026-12-29 00:30:22 UTC.
+Checked **2026-12-29 09:30:22 +08** / 2026-12-29 01:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 49,024.35 |
 | Previous completed close | 48,593.23 |
 | Close time | 2026-12-29 08:00:00 +08 / 2026-12-29 00:00:00 UTC |
-| Current price | 48,962.01 at 2026-12-29 00:30:23 UTC |
-| Range low / high | 47,676.34 / 49,442.39 |
+| Current price | 49,027.49 at 2026-12-29 01:30:23 UTC |
+| Range low / high | 47,676.34 / 49,288.00 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: range held, no new signal, and price remains mid-range. Updated: neutral bias; latest 4H close 49,024 is modestly higher but still well inside 42,000-53,637.54, so action is drift not breakout. Key levels remain those pivots; no tracked setup, wait for confirmation. Risk is range whipsaw; decisive 4H close outside either pivot invalidates neutral.
+Previous read right: range held, no new signal, price still mid-range. Updated: neutral bias; latest 4H close 49,024 is modestly higher but inside 42,000-53,637.54, so drift not breakout. Key levels are those pivots; no tracked setup, confirmation still needed. Risk is range whipsaw; decisive 4H close outside either pivot invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / INVALIDATED — SETUP_INVALIDATED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,574.69 |
 | Previous completed close | 1,549.99 |
 | Close time | 2026-12-29 08:00:00 +08 / 2026-12-29 00:00:00 UTC |
-| Current price | 1,571.87 at 2026-12-29 00:30:24 UTC |
-| Range low / high | 1,521.80 / 1,583.89 |
+| Current price | 1,575.49 at 2026-12-29 01:30:24 UTC |
+| Range low / high | 1,521.80 / 1,585.51 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price remained mid-range and neutral. Updated read: bias neutral; latest 4H close 1574.69 and quote 1571.87 sit inside 1300.0-1627.41, showing mild upward drift but no breakout confirmation. Key levels remain 1300.0 and 1627.41. Risk is continued chop or rejection near upper pivot; a completed 4H close outside either pivot would invalidate.
+Previous read was right: price remains mid-range and neutral. Updated read: bias neutral; latest 4H close 1574.69 and quote 1575.49 stay inside 1300.0-1627.41, showing mild upward drift but no breakout confirmation. Key levels: 1300.0 and 1627.41. Risk is continued chop or rejection near upper pivot; a completed 4H close outside either pivot would invalidate.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
