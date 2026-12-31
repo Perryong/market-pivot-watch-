@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-31 13:30:22 +08** / 2026-12-31 05:30:22 UTC.
+Checked **2026-12-31 14:30:22 +08** / 2026-12-31 06:30:22 UTC.
 
 ## BTCUSDT
 
@@ -22,7 +22,7 @@ Completed-candle state: **neutral**. No new 4H candle since the previous check.
 | Latest completed 4H close | 51,128.10 |
 | Previous completed close | 49,999.98 |
 | Close time | 2026-12-31 12:00:00 +08 / 2026-12-31 04:00:00 UTC |
-| Current price | 51,168.08 at 2026-12-31 05:30:23 UTC |
+| Current price | 51,188.60 at 2026-12-31 06:30:23 UTC |
 | Range low / high | 48,198.09 / 51,691.63 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right: price remained inside 42,000–53,637.54 and drifted higher. Updated read: neutral with upward drift; latest 4H close and quote are higher but still below the upper pivot, so no breakout confirmation. Key levels: 42,000 and 53,637.54. Risk: a decisive 4H close outside either invalidates neutral; wait for confirmation.
+Prior read was right: price stayed within 42,000–53,637.54 and edged higher without breakout confirmation. Updated read: neutral with upward drift; latest 4H close and quote are higher but remain below the upper pivot, so action stays WAIT. Key levels: 42,000 and 53,637.54. Risk: a decisive 4H close outside either invalidates neutral.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -70,7 +70,7 @@ Completed-candle state: **bullish**. No new 4H candle since the previous check.
 | Latest completed 4H close | 1,645.05 |
 | Previous completed close | 1,596.18 |
 | Close time | 2026-12-31 12:00:00 +08 / 2026-12-31 04:00:00 UTC |
-| Current price | 1,644.08 at 2026-12-31 05:30:24 UTC |
+| Current price | 1,649.10 at 2026-12-31 06:30:24 UTC |
 | Range low / high | 1,549.73 / 1,659.90 |
 
 Range definition: Provider rolling 24h range.
@@ -90,7 +90,7 @@ Retest: not yet confirmed on a later completed bar.
 
 ### AI analysis
 
-Previous read was right: ETH remains above 1627.41 and the breakout is still unretested. Latest completed 4H close 1645.05 keeps bias mildly bullish, but no new signal is confirmed. Key levels: 1627.41 support/invalidation, then 1300; upside targets 1954.82/2282.23. Risk: a completed 4H close below 1627.41 would invalidate the breakout and restore chop risk.
+Previous read was right: ETH held above 1627.41; no retest or new signal is confirmed. Latest 4H close 1645.05 keeps bias mildly bullish above the upper pivot, but breakout remains unretested. Key levels: 1627.41 support/invalidation, then 1300; upside targets 1954.82/2282.23. Risk: completed 4H close below 1627.41 invalidates breakout and restores chop. Status: wait for confirmation.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
