@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2026-12-31 15:30:22 +08** / 2026-12-31 07:30:22 UTC.
+Checked **2026-12-31 16:30:22 +08** / 2026-12-31 08:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,14 +15,14 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 51,128.10 |
-| Previous completed close | 49,999.98 |
-| Close time | 2026-12-31 12:00:00 +08 / 2026-12-31 04:00:00 UTC |
-| Current price | 51,148.35 at 2026-12-31 07:30:23 UTC |
+| Latest completed 4H close | 51,264.68 |
+| Previous completed close | 51,128.10 |
+| Close time | 2026-12-31 16:00:00 +08 / 2026-12-31 08:00:00 UTC |
+| Current price | 51,157.44 at 2026-12-31 08:30:23 UTC |
 | Range low / high | 48,198.09 / 51,691.63 |
 
 Range definition: Provider rolling 24h range.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right: price stayed inside the range and edged higher without breakout confirmation. Updated read: neutral with upward drift; latest 4H close and quote are higher but still below the upper pivot, so action stays WAIT. Key levels: 42,000 and 53,637.54. Risk: a decisive 4H close outside either invalidates the neutral view.
+Prior read was right: price stayed inside the pivots and edged higher without breakout confirmation. Updated read: neutral with upward drift; the latest 4H close rose but the quote slipped slightly, both still inside 42,000 and 53,637.54, so action stays WAIT. Risk: a decisive 4H close outside either pivot invalidates the neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -55,7 +55,7 @@ Selling an existing long and opening a short are different actions. Targets are 
 STATUS: NO NEW SIGNAL
 ACTION NOW: WAIT FOR CONFIRMATION
 
-**COMBINED (4H + 1H): HOLD** — 4H bullish but 1H trend↑ but momentum↓
+**COMBINED (4H + 1H): BUY** — 4H bullish + 1H trend↑ + momentum↑, no gap overhead
 
 [Open actual TradingView 4H chart](https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240)
 
@@ -63,14 +63,14 @@ Shadow research: **WAIT / RETEST_PENDING — WAIT_FOR_RETEST**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / RETEST_PENDING — WAIT_FOR_RETEST**. No order or fill.
 
-Completed-candle state: **bullish**. No new 4H candle since the previous check.
+Completed-candle state: **bullish**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,645.05 |
-| Previous completed close | 1,596.18 |
-| Close time | 2026-12-31 12:00:00 +08 / 2026-12-31 04:00:00 UTC |
-| Current price | 1,646.58 at 2026-12-31 07:30:24 UTC |
+| Latest completed 4H close | 1,645.73 |
+| Previous completed close | 1,645.05 |
+| Close time | 2026-12-31 16:00:00 +08 / 2026-12-31 08:00:00 UTC |
+| Current price | 1,642.49 at 2026-12-31 08:30:24 UTC |
 | Range low / high | 1,549.73 / 1,659.90 |
 
 Range definition: Provider rolling 24h range.
@@ -90,7 +90,7 @@ Retest: not yet confirmed on a later completed bar.
 
 ### AI analysis
 
-Previous read was right: no retest or new signal, ETH still above 1627.41. Bias remains mildly bullish; latest 4H close 1645.05 sits above the upper pivot, but breakout is unretested. Key levels: 1627.41 support/invalidation, then 1300; upside targets 1954.82/2282.23. Risk: a completed 4H close below 1627.41 invalidates the breakout and restores chop. Status: wait for confirmation.
+Previous read was right: no retest or new signal, still above 1627.41. Bias mildly bullish; latest 4H close 1645.73 edged higher above upper pivot, but breakout unretested. Key levels: 1627.41 support/invalidation, then 1300; upside targets 1954.82/2282.23. Risk: completed 4H close below 1627.41 invalidates breakout and restores chop. Status: wait for confirmation.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
