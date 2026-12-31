@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2027-01-01 03:30:22 +08** / 2026-12-31 19:30:22 UTC.
+Checked **2027-01-01 04:30:22 +08** / 2026-12-31 20:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 49,647.44 |
-| Previous completed close | 51,068.96 |
-| Close time | 2027-01-01 00:00:00 +08 / 2026-12-31 16:00:00 UTC |
-| Current price | 49,278.99 at 2026-12-31 19:30:23 UTC |
-| Range low / high | 48,205.54 / 51,691.63 |
+| Latest completed 4H close | 49,342.73 |
+| Previous completed close | 49,647.44 |
+| Close time | 2027-01-01 04:00:00 +08 / 2026-12-31 20:00:00 UTC |
+| Current price | 49,318.05 at 2026-12-31 20:30:23 UTC |
+| Range low / high | 48,226.85 / 51,691.63 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right: price stayed soft below the lower 4H close while remaining well inside frozen pivots. Updated: neutral with slight downward lean; quote below latest 4H close, range intact, no setup. Key levels 42,000 and 53,637.54. Risk: decisive 4H close outside either pivot invalidates range view.
+Prior read held: price remains soft and inside frozen pivots. Updated: neutral with slight downward lean; latest 4H close slipped to 49,342.73 and quote is just below it, still far inside range, no setup. Key levels 42,000 and 53,637.54. Risk: decisive 4H close outside either pivot invalidates range view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / REJECTED — TOO_FAR_FROM_PIVOT**. No order or fill.
 
-Completed-candle state: **neutral**. No new 4H candle since the previous check.
+Completed-candle state: **neutral**. New completed candle processed.
 
 | Market data | Value |
 |---|---|
-| Latest completed 4H close | 1,609.61 |
-| Previous completed close | 1,642.32 |
-| Close time | 2027-01-01 00:00:00 +08 / 2026-12-31 16:00:00 UTC |
-| Current price | 1,584.16 at 2026-12-31 19:30:24 UTC |
-| Range low / high | 1,551.01 / 1,659.90 |
+| Latest completed 4H close | 1,592.05 |
+| Previous completed close | 1,609.61 |
+| Close time | 2027-01-01 04:00:00 +08 / 2026-12-31 20:00:00 UTC |
+| Current price | 1,588.73 at 2026-12-31 20:30:24 UTC |
+| Range low / high | 1,556.05 / 1,659.90 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-The prior read was right: price stayed below 1627.41 and the soft-bearish caution held. Bias remains neutral-to-soft-bearish; the latest 4H close 1609.61 and quote 1584.16 are still below the upper pivot after the failed bounce, so wait for confirmation. Key levels: 1627.41 resistance, 1300 support. Risk/invalidation: a sustained move back above 1627.41 revives the bullish case.
+Broadly right: price failed back below 1627.41 and the soft-bearish caution held. Updated bias remains neutral-to-soft-bearish; latest 4H close 1592.05 and quote 1588.73 are still below the upper pivot after rejection, with no tracked setup, so wait for confirmation. Key levels: 1627.41 resistance, 1300 support. Risk/invalidation: a sustained move back above 1627.41 revives the bullish case.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
