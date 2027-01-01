@@ -1,18 +1,18 @@
 {
-  "checked_at": 1798788622.4656036,
+  "checked_at": 1798792222.4729726,
   "markets": [
     {
       "id": "BTCUSDT",
-      "checked_at": 1798788622.4656036,
+      "checked_at": 1798792222.4729726,
       "tradingview_symbol": "BINANCE:BTCUSDT",
       "chart": "https://www.tradingview.com/chart/?symbol=BINANCE%3ABTCUSDT&interval=240",
       "state": "neutral",
       "signal": null,
       "action": "WAIT FOR CONFIRMATION",
-      "close": 49224.57,
-      "previous_close": 49382.95,
-      "close_time": 1798776000,
-      "new_candle": false,
+      "close": 49422.96,
+      "previous_close": 49224.57,
+      "close_time": 1798790400,
+      "new_candle": true,
       "baseline": false,
       "lower": 42000.0,
       "upper": 53637.54,
@@ -31,11 +31,11 @@
       "events": [],
       "notes": [],
       "quote": {
-        "price": 49320.23,
-        "time": 1798788623.001
+        "price": 49422.29,
+        "time": 1798792223.001
       },
       "low": 48874.01,
-      "high": 51362.29,
+      "high": 51234.56,
       "range_label": "Provider rolling 24h range",
       "source": "binance",
       "sources": [
@@ -43,15 +43,6 @@
         "https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT"
       ],
       "analysis_candles": [
-        {
-          "start": 1795910400,
-          "open": 59373.34,
-          "high": 59433.56,
-          "low": 59126.73,
-          "close": 59293.03,
-          "complete": true,
-          "duration": 14400
-        },
         {
           "start": 1795924800,
           "open": 59293.03,
@@ -1837,23 +1828,23 @@
         {
           "start": 1798776000,
           "open": 49224.58,
-          "high": 49455.0,
+          "high": 49466.44,
           "low": 49100.01,
-          "close": 49320.22,
+          "close": 49422.96,
+          "complete": true,
+          "duration": 14400
+        },
+        {
+          "start": 1798790400,
+          "open": 49422.95,
+          "high": 49460.59,
+          "low": 49374.21,
+          "close": 49422.29,
           "complete": false,
           "duration": 14400
         }
       ],
       "chart_candles": [
-        {
-          "start": 1797912000,
-          "open": 45854.99,
-          "high": 45917.13,
-          "low": 44640.09,
-          "close": 44956.43,
-          "complete": true,
-          "duration": 14400
-        },
         {
           "start": 1797926400,
           "open": 44957.14,
@@ -2384,6 +2375,15 @@
           "close": 49224.57,
           "complete": true,
           "duration": 14400
+        },
+        {
+          "start": 1798776000,
+          "open": 49224.58,
+          "high": 49466.44,
+          "low": 49100.01,
+          "close": 49422.96,
+          "complete": true,
+          "duration": 14400
         }
       ],
       "status": "NO NEW SIGNAL",
@@ -2394,58 +2394,59 @@
         "h1_reason": "trend↓ but momentum↑",
         "trend": "down",
         "closed": {
-          "open": 49163.1,
-          "close": 49389.49
+          "open": 49389.48,
+          "close": 49422.96
         },
         "fvgs": [
           [
             "bear",
+            50813.84,
+            50821.27
+          ],
+          [
+            "bear",
             49783.06,
             50456.25
+          ],
+          [
+            "bull",
+            49232.74,
+            49314.36
           ]
         ]
       },
       "shadow": {
         "version": 1,
         "range_id": "d25efb3114afdac400e05b04690da274cd3856cfd3e9214f5bfbdbbfcddb226f",
-        "last_end": 1798776000,
+        "last_end": 1798790400,
         "status": "WATCHING",
         "reason": "WAIT_FOR_NEW_BREAKOUT",
         "decision": "WAIT",
         "transitions": [],
-        "range_age_hours": 651.5062404454417,
+        "range_age_hours": 652.5062424923976,
         "range_review_due": true
       },
       "hourly": {
         "version": 1,
         "range_id": "d25efb3114afdac400e05b04690da274cd3856cfd3e9214f5bfbdbbfcddb226f",
-        "last_end": 1798786800,
+        "last_end": 1798790400,
         "last_bar": [
-          1798783200,
-          49163.1,
-          49455.0,
-          49163.1,
-          49389.49
+          1798786800,
+          49389.48,
+          49466.44,
+          49314.36,
+          49422.96
         ],
-        "last_4h_end": 1798776000,
+        "last_4h_end": 1798790400,
         "status": "WATCHING",
         "reason": "RANGE_CHANGED",
         "decision": "WAIT",
         "transitions": [],
         "direction": "neutral",
-        "checked_at": 1798788622.4656036,
-        "close_time": 1798786800
+        "checked_at": 1798792222.4729726,
+        "close_time": 1798790400
       },
       "hourly_candles": [
-        {
-          "start": 1798070400,
-          "open": 47067.7,
-          "high": 47168.45,
-          "low": 46889.68,
-          "close": 47024.43,
-          "complete": true,
-          "duration": 3600
-        },
         {
           "start": 1798074000,
           "open": 47024.43,
@@ -4227,18 +4228,18 @@
           "close": 49389.49,
           "complete": true,
           "duration": 3600
+        },
+        {
+          "start": 1798786800,
+          "open": 49389.48,
+          "high": 49466.44,
+          "low": 49314.36,
+          "close": 49422.96,
+          "complete": true,
+          "duration": 3600
         }
       ],
       "hourly_chart_candles": [
-        {
-          "start": 1798570800,
-          "open": 47966.56,
-          "high": 47981.48,
-          "low": 47735.6,
-          "close": 47849.36,
-          "complete": true,
-          "duration": 3600
-        },
         {
           "start": 1798574400,
           "open": 47849.37,
@@ -4769,21 +4770,30 @@
           "close": 49389.49,
           "complete": true,
           "duration": 3600
+        },
+        {
+          "start": 1798786800,
+          "open": 49389.48,
+          "high": 49466.44,
+          "low": 49314.36,
+          "close": 49422.96,
+          "complete": true,
+          "duration": 3600
         }
       ]
     },
     {
       "id": "ETHUSDT",
-      "checked_at": 1798788622.4656036,
+      "checked_at": 1798792222.4729726,
       "tradingview_symbol": "BINANCE:ETHUSDT",
       "chart": "https://www.tradingview.com/chart/?symbol=BINANCE%3AETHUSDT&interval=240",
       "state": "neutral",
       "signal": null,
       "action": "WAIT FOR CONFIRMATION",
-      "close": 1593.09,
-      "previous_close": 1599.62,
-      "close_time": 1798776000,
-      "new_candle": false,
+      "close": 1600.36,
+      "previous_close": 1593.09,
+      "close_time": 1798790400,
+      "new_candle": true,
       "baseline": false,
       "lower": 1300.0,
       "upper": 1627.41,
@@ -4802,8 +4812,8 @@
       "events": [],
       "notes": [],
       "quote": {
-        "price": 1598.57,
-        "time": 1798788623.813
+        "price": 1602.86,
+        "time": 1798792223.886
       },
       "low": 1577.42,
       "high": 1652.16,
@@ -4814,15 +4824,6 @@
         "https://data-api.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT"
       ],
       "analysis_candles": [
-        {
-          "start": 1795910400,
-          "open": 1647.39,
-          "high": 1648.69,
-          "low": 1637.8,
-          "close": 1643.49,
-          "complete": true,
-          "duration": 14400
-        },
         {
           "start": 1795924800,
           "open": 1643.49,
@@ -6610,21 +6611,21 @@
           "open": 1593.1,
           "high": 1605.56,
           "low": 1587.34,
-          "close": 1598.57,
+          "close": 1600.36,
+          "complete": true,
+          "duration": 14400
+        },
+        {
+          "start": 1798790400,
+          "open": 1600.37,
+          "high": 1604.7,
+          "low": 1600.05,
+          "close": 1602.86,
           "complete": false,
           "duration": 14400
         }
       ],
       "chart_candles": [
-        {
-          "start": 1797912000,
-          "open": 1508.1,
-          "high": 1508.49,
-          "low": 1446.31,
-          "close": 1452.9,
-          "complete": true,
-          "duration": 14400
-        },
         {
           "start": 1797926400,
           "open": 1452.91,
@@ -7155,6 +7156,15 @@
           "close": 1593.09,
           "complete": true,
           "duration": 14400
+        },
+        {
+          "start": 1798776000,
+          "open": 1593.1,
+          "high": 1605.56,
+          "low": 1587.34,
+          "close": 1600.36,
+          "complete": true,
+          "duration": 14400
         }
       ],
       "status": "NO NEW SIGNAL",
@@ -7162,24 +7172,29 @@
         "decision": "HOLD",
         "reason": "4H neutral, no structure",
         "h1_signal": "NO",
-        "h1_reason": "trend↑ + momentum↑ but bearish gap overhead",
+        "h1_reason": "trend↑ but momentum↓",
         "trend": "up",
         "closed": {
-          "open": 1593.11,
-          "close": 1602.93
+          "open": 1602.94,
+          "close": 1600.36
         },
         "fvgs": [
           [
             "bear",
             1614.33,
             1625.82
+          ],
+          [
+            "bull",
+            1595.17,
+            1596.69
           ]
         ]
       },
       "shadow": {
         "version": 1,
         "range_id": "d6fe5e389b6d809955ec4405dddbdcf95ba27c03db9feb886f292241b87c8e8d",
-        "last_end": 1798776000,
+        "last_end": 1798790400,
         "status": "INVALIDATED",
         "reason": "SETUP_INVALIDATED",
         "side": "BUY",
@@ -7199,13 +7214,13 @@
         "resolved_at": 1798732800,
         "decision": "WAIT",
         "transitions": [],
-        "range_age_hours": 651.5062404454417,
+        "range_age_hours": 652.5062424923976,
         "range_review_due": true
       },
       "hourly": {
         "version": 1,
         "range_id": "d6fe5e389b6d809955ec4405dddbdcf95ba27c03db9feb886f292241b87c8e8d",
-        "last_end": 1798786800,
+        "last_end": 1798790400,
         "status": "REJECTED",
         "reason": "TOO_FAR_FROM_PIVOT",
         "side": "BUY",
@@ -7223,13 +7238,13 @@
         "lower": 1300.0,
         "upper": 1627.41,
         "last_bar": [
-          1798783200,
-          1593.11,
-          1605.56,
-          1593.06,
-          1602.93
+          1798786800,
+          1602.94,
+          1603.09,
+          1596.69,
+          1600.36
         ],
-        "last_4h_end": 1798776000,
+        "last_4h_end": 1798790400,
         "retest_close_time": 1798729200,
         "entry": 1631.2,
         "target": 1954.8200000000002,
@@ -7247,19 +7262,10 @@
         "decision": "WAIT",
         "transitions": [],
         "direction": "neutral",
-        "checked_at": 1798788622.4656036,
-        "close_time": 1798786800
+        "checked_at": 1798792222.4729726,
+        "close_time": 1798790400
       },
       "hourly_candles": [
-        {
-          "start": 1798070400,
-          "open": 1526.26,
-          "high": 1534.0,
-          "low": 1522.86,
-          "close": 1525.57,
-          "complete": true,
-          "duration": 3600
-        },
         {
           "start": 1798074000,
           "open": 1525.57,
@@ -9041,18 +9047,18 @@
           "close": 1602.93,
           "complete": true,
           "duration": 3600
+        },
+        {
+          "start": 1798786800,
+          "open": 1602.94,
+          "high": 1603.09,
+          "low": 1596.69,
+          "close": 1600.36,
+          "complete": true,
+          "duration": 3600
         }
       ],
       "hourly_chart_candles": [
-        {
-          "start": 1798570800,
-          "open": 1533.73,
-          "high": 1534.19,
-          "low": 1524.3,
-          "close": 1531.26,
-          "complete": true,
-          "duration": 3600
-        },
         {
           "start": 1798574400,
           "open": 1531.26,
@@ -9583,12 +9589,21 @@
           "close": 1602.93,
           "complete": true,
           "duration": 3600
+        },
+        {
+          "start": 1798786800,
+          "open": 1602.94,
+          "high": 1603.09,
+          "low": 1596.69,
+          "close": 1600.36,
+          "complete": true,
+          "duration": 3600
         }
       ]
     },
     {
       "id": "XAUUSD",
-      "checked_at": 1798788622.4656036,
+      "checked_at": 1798792222.4729726,
       "tradingview_symbol": "OANDA:XAUUSD",
       "chart": "https://www.tradingview.com/chart/?symbol=OANDA%3AXAUUSD&interval=240",
       "status": "DATA UNAVAILABLE",
@@ -9614,7 +9629,7 @@
     },
     {
       "id": "USOIL",
-      "checked_at": 1798788622.4656036,
+      "checked_at": 1798792222.4729726,
       "tradingview_symbol": "OANDA:WTICOUSD",
       "chart": "https://www.tradingview.com/chart/?symbol=OANDA%3AWTICOUSD&interval=240",
       "status": "DATA UNAVAILABLE",
@@ -9640,7 +9655,7 @@
     },
     {
       "id": "SPX500",
-      "checked_at": 1798788622.4656036,
+      "checked_at": 1798792222.4729726,
       "tradingview_symbol": "OANDA:SPX500USD",
       "chart": "https://www.tradingview.com/chart/?symbol=OANDA%3ASPX500USD&interval=240",
       "status": "DATA UNAVAILABLE",
