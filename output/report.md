@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2027-01-02 04:30:22 +08** / 2027-01-01 20:30:22 UTC.
+Checked **2027-01-02 05:30:22 +08** / 2027-01-01 21:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 49,089.83 |
 | Previous completed close | 49,102.20 |
 | Close time | 2027-01-02 04:00:00 +08 / 2027-01-01 20:00:00 UTC |
-| Current price | 48,901.48 at 2027-01-01 20:30:23 UTC |
-| Range low / high | 48,611.00 / 49,728.99 |
+| Current price | 47,968.36 at 2027-01-01 21:30:23 UTC |
+| Range low / high | 47,707.04 / 49,728.99 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: price stayed mid-range and drifted mildly lower without breakout confirmation. Updated read: bias neutral; latest 4H close 49,089.83 and quote near 48,901 remain well inside 42,000-53,637.54, so no decisive move. Key levels: 42,000 and 53,637.54. Risk: a decisive 4H close outside either pivot invalidates the neutral range view.
+Previous read broadly right: no range breakout, though price has slipped lower. Updated read: neutral; latest 4H close 49,089.83 and quote near 47,968 stay inside frozen 42,000-53,637.54, so action is range-bound with mild downside pressure, not confirmed trend. Key levels: 42,000 and 53,637.54. Risk: decisive 4H close outside either pivot would invalidate neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / REJECTED — TOO_FAR_FROM_PIVOT**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,611.44 |
 | Previous completed close | 1,617.02 |
 | Close time | 2027-01-02 04:00:00 +08 / 2027-01-01 20:00:00 UTC |
-| Current price | 1,605.73 at 2027-01-01 20:30:24 UTC |
-| Range low / high | 1,582.98 / 1,629.60 |
+| Current price | 1,570.88 at 2027-01-01 21:30:24 UTC |
+| Range low / high | 1,562.67 / 1,629.60 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Previous read was right: neutrality held with no confirmed breakout. Updated read: neutral bias; latest 4H close 1611.44 and quote 1605.73 remain below upper pivot 1627.41 and well above lower 1300, so price action shows no confirmed directional move. Key levels: 1627.41 and 1300. Risk: sustained move above 1627.41 would invalidate neutral view.
+Previous read was right: neutrality held with no confirmed breakout. Updated read: neutral bias; latest 4H close 1611.44 and quote 1570.88 remain below upper pivot 1627.41 and well above lower 1300, so the pullback shows no confirmed directional move. Key levels: 1627.41 and 1300. Risk: sustained move above 1627.41 would invalidate neutral view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
