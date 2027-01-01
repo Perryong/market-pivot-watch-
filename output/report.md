@@ -1,6 +1,6 @@
 # Four-hour pivot watch
 
-Checked **2027-01-01 08:30:22 +08** / 2027-01-01 00:30:22 UTC.
+Checked **2027-01-01 09:30:22 +08** / 2027-01-01 01:30:22 UTC.
 
 ## BTCUSDT
 
@@ -15,15 +15,15 @@ Shadow research: **WAIT / WATCHING — WAIT_FOR_NEW_BREAKOUT**. Baseline unchang
 
 4H direction / 1H entry: **WAIT / WATCHING — RANGE_CHANGED**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 49,382.95 |
 | Previous completed close | 49,342.73 |
 | Close time | 2027-01-01 08:00:00 +08 / 2027-01-01 00:00:00 UTC |
-| Current price | 49,471.62 at 2027-01-01 00:30:23 UTC |
-| Range low / high | 48,874.01 / 51,691.63 |
+| Current price | 49,193.74 at 2027-01-01 01:30:23 UTC |
+| Range low / high | 48,874.01 / 51,475.19 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -41,7 +41,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read was right on WAIT/mid-range but its slight downward lean was not confirmed. Updated: neutral, now stabilizing; latest 4H close edged higher and quote sits just above it, still well inside frozen pivots. Key levels remain 42,000 and 53,637.54. Risk: a decisive 4H close outside either pivot invalidates the range view; no setup is confirmed.
+Prior read was right: neutral/stabilizing held; latest 4H close edged higher and remains inside frozen pivots. Updated: neutral/range-bound; quote sits below that close, so no directional confirmation. Key levels: 42,000 and 53,637.54. Risk: a decisive 4H close outside either pivot invalidates the range view; no setup confirmed.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
@@ -63,15 +63,15 @@ Shadow research: **WAIT / INVALIDATED — SETUP_INVALIDATED**. Baseline unchange
 
 4H direction / 1H entry: **WAIT / REJECTED — TOO_FAR_FROM_PIVOT**. No order or fill.
 
-Completed-candle state: **neutral**. New completed candle processed.
+Completed-candle state: **neutral**. No new 4H candle since the previous check.
 
 | Market data | Value |
 |---|---|
 | Latest completed 4H close | 1,599.62 |
 | Previous completed close | 1,592.05 |
 | Close time | 2027-01-01 08:00:00 +08 / 2027-01-01 00:00:00 UTC |
-| Current price | 1,602.00 at 2027-01-01 00:30:23 UTC |
-| Range low / high | 1,577.42 / 1,659.90 |
+| Current price | 1,590.44 at 2027-01-01 01:30:24 UTC |
+| Range low / high | 1,577.42 / 1,656.15 |
 
 Range definition: Provider rolling 24h range.
 Pivot selection: Frozen high/low of six prior completed 4H candles; latest excluded. These levels stay fixed until explicitly reset.
@@ -89,7 +89,7 @@ No tracked active setup. Price state alone does not establish a new entry.
 
 ### AI analysis
 
-Prior read held: price remains below 1627.41 with no confirmation. Bias neutral-to-soft-bearish; latest 4H close 1599.62 and quote 1602 are slightly firmer but still below the upper pivot after rejection, with no tracked setup. Key levels: 1627.41 resistance, 1300 support. Risk: a sustained move above 1627.41 invalidates the soft-bearish view.
+Prior read held: price stayed below 1627.41 with no confirmation, though quote has slipped to 1590.44. Bias remains neutral-to-soft-bearish: latest 4H close 1599.62 edged up from 1592.05 but still sits under upper pivot after rejection, no tracked setup. Key levels: 1627.41 resistance, 1300 support. Risk: sustained move above 1627.41 invalidates soft-bearish view.
 
 
 Strategy: completed 4H pivot breakout plus a later completed retest; targets project one and two range widths. Breakout signals ignore active candles and intrabar wicks. Retest touches use the range of a later finished candle.
